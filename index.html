@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stacey Annan</title>
+<meta name="description" content="Stacey Annan: full-stack developer and M.S. CS &amp; AI student at Boston University. Explore my projects as koi in an interactive pond.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Stacey Annan">
+<meta property="og:description" content="Full-stack developer and M.S. CS &amp; AI student at Boston University. Explore my projects as koi in an interactive pond.">
+<meta property="og:url" content="https://staceya132.github.io/">
+<meta property="og:image" content="https://staceya132.github.io/thumb.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230f2d44'/%3E%3Cpath d='M14 34c6-12 22-16 32-8l8-6-2 10 2 10-8-6c-10 8-26 4-32-0z' fill='%23fbf7ef'/%3E%3Ccircle cx='30' cy='30' r='5' fill='%23e8432e'/%3E%3Ccircle cx='22' cy='35' r='3' fill='%23e8432e'/%3E%3C/svg%3E">
+<meta name="claude:search" content="An interactive developer portfolio built as a koi pond. Each project is a koi fish swimming in a jade pond; tapping a fish opens a lily-pad card with the project's details, tech stack and code link, and tapping the water drops food the fish swim toward. The page opens on the owner's name centered over gentle ripples; scrolling down reveals the full-screen pond, with a splash when a fish is tapped. An All projects list opens every project. Also has lily-pad skill cards, a resume section, a moonlit night pond with fireflies, a baby koi for a project in progress, an about section, a stepping-stone journey timeline, a quick-questions chat, a resume link and contact links. Calm mint and jade style.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#9fd6bf,#0b1f1a);--ink:light-dark(#0d2a23,#dff5ea);--band:#0b1c2e;--night:#0f2d44;--mint:#9fe8c8;--koi:#ff7a2e;--paper:#fbfffd;--water:#1f7a66;--disp:Fredoka,'Arial Rounded MT Bold',system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--disp);font-weight:700;line-height:1.05;margin:0}
+h2{font-size:clamp(36px,5.5vw,60px);margin-bottom:28px}
+a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--koi);outline-offset:3px}
+.band{padding-block:clamp(72px,9vw,140px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);transition:background .4s,color .4s}
+nav.night{background:rgba(11,28,46,.86);color:#e6fff4}
+nav.night .links a:hover{text-decoration-color:var(--mint)}
+nav .in{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);max-width:none}
+nav .logo{font-family:var(--disp);font-weight:700;font-size:24px;text-decoration:none;margin-right:auto;white-space:nowrap}
+nav .links{display:flex;gap:18px;overflow-x:auto}
+nav .links a{text-decoration:none;font-weight:700;white-space:nowrap;padding:8px 0}
+nav .links a:hover{text-decoration:underline;text-decoration-thickness:3px;text-decoration-color:var(--koi)}
+@media(max-width:560px){nav .links a.opt{display:none}}
+</style>
+<nav><div class="in">
+  <a class="logo" href="#intro">Stacey Annan</a>
+  <div class="links"><a href="#pond">Projects</a><a class="opt" href="#about">About</a><a class="opt" href="#journey">Journey</a><a class="opt" href="#contact">Contact</a><a href="#resume">Resume</a></div>
+</div></nav>
+
+
+<style>
+.ctrl{display:flex;flex-wrap:wrap;gap:8px}
+.ctrl button{min-height:44px;padding:0 16px 0 12px;border:2px solid rgba(255,255,255,.55);background:rgba(8,32,27,.62);color:#f2fff8;font-weight:700;border-radius:999px;display:inline-flex;align-items:center;gap:8px}
+.ctrl button[aria-pressed=true]{background:#f2fff8;color:#0d2a23;border-color:#f2fff8}
+.bottom{position:absolute;left:0;right:0;bottom:18px;padding-inline:max(5vw,16px);display:grid;gap:10px;justify-items:start;pointer-events:none}
+.bottom>*{pointer-events:auto}
+.ctrl i{width:14px;height:14px;border-radius:50%;border:2px solid currentColor}
+@media(max-width:600px){.ctrl{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;max-width:100%}.ctrl button{flex:none}.bottom{bottom:84px}}
+.pond{position:relative;height:calc(100svh - 62px);min-height:540px;max-height:960px;background:var(--night);overflow:hidden}
+.pond::before,.pond::after{content:"";position:absolute;left:0;right:0;z-index:1;pointer-events:none}
+.pond::before{top:0;height:200px;background:linear-gradient(180deg,var(--night),rgba(15,45,68,0))}
+.pond::after{bottom:0;height:240px;background:linear-gradient(180deg,rgba(11,28,46,0),var(--band))}
+.bottom{z-index:2}
+.allb{position:absolute;top:16px;right:max(5vw,16px);z-index:2;min-height:44px;padding:0 18px;border-radius:999px;border:2px solid rgba(255,255,255,.55);background:rgba(8,32,27,.62);color:#f2fff8;font-weight:800}
+.allb:hover{background:rgba(8,32,27,.85)}
+.alll{list-style:none;margin:0;padding:0 24px 24px;display:grid;gap:8px}
+.alll h4{margin:14px 0 2px;font-family:var(--disp);font-size:18px;display:flex;align-items:center;gap:8px}
+.alll h4 i{width:12px;height:12px;border-radius:50%}
+.alll button{width:100%;text-align:left;min-height:48px;padding:8px 14px;border:2px solid #b9d4c6;border-radius:14px;background:#fff;color:#0d2a23;font-weight:700;display:flex;justify-content:space-between;gap:10px}
+.alll button:hover,.alll button:focus-visible{border-color:var(--koi)}
+.alll button span{color:#5a7a6e;font-weight:600;font-size:14px}
+.pond canvas{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:pointer;touch-action:pan-y}
+.pond .tip{margin:0;background:rgba(8,32,27,.72);color:#e6fff4;padding:8px 14px;border-radius:999px;font-size:14px;font-weight:700;pointer-events:none}
+</style>
+<style>
+.intro{background:linear-gradient(180deg,#9fd6bf 0.0%,#9fd6bf 2.5%,#9fd6bf 5.0%,#9fd6bf 7.5%,#9fd6bf 10.0%,#9fd6bf 12.5%,#9fd6bf 15.0%,#9fd6bf 17.5%,#9fd6bf 20.0%,#9fd6bf 22.5%,#9ed6bf 25.0%,#9dd5be 27.5%,#9bd4bd 30.0%,#99d3bc 32.5%,#96d2bb 35.0%,#92d0b9 37.5%,#8eceb8 40.0%,#8accb6 42.5%,#85cab3 45.0%,#80c8b1 47.5%,#7ac5af 50.0%,#74c3ac 52.5%,#6ec0aa 55.0%,#66b9a6 57.5%,#5cb1a2 60.0%,#53a89e 62.5%,#49a09a 65.0%,#409796 67.5%,#368f92 70.0%,#2d858b 72.5%,#287780 75.0%,#246a76 77.5%,#205e6c 80.0%,#1c5363 82.5%,#18495b 85.0%,#164155 87.5%,#133a4f 90.0%,#11344a 92.5%,#103047 95.0%,#0f2e45 97.5%,#0f2d44 100.0%);position:relative;height:calc(100svh - 62px);min-height:480px;display:grid;place-items:center;text-align:center;overflow:hidden;padding:24px max(5vw,16px)}
+.intro .ring{position:absolute;left:50%;top:50%;width:200px;height:200px;margin:-100px 0 0 -100px;border:2px solid color-mix(in srgb,var(--water) 45%,transparent);border-radius:50%;animation:ring 7s ease-out infinite;opacity:0}
+.intro .ring:nth-child(2){animation-delay:2.33s}.intro .ring:nth-child(3){animation-delay:4.66s}
+@keyframes ring{0%{transform:scale(.3);opacity:.9}100%{transform:scale(5.5);opacity:0}}
+.intro .txt{position:relative;z-index:1;will-change:transform,opacity}
+#peek{position:absolute;left:0;right:0;bottom:0;width:100%;height:210px;pointer-events:none}
+.intro h1{font-size:clamp(56px,12vw,168px);letter-spacing:-1px}
+.intro p{font-size:clamp(17px,2vw,22px);font-weight:700;margin:18px auto 0;max-width:36ch}
+.down{position:absolute;left:50%;bottom:28px;translate:-50% 0;display:inline-flex;flex-direction:column;align-items:center;gap:6px;text-decoration:none;font-weight:800;font-size:15px}
+.down span{width:26px;height:40px;border:2px solid currentColor;border-radius:14px;position:relative}
+.down span::after{content:"";position:absolute;left:50%;top:7px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:currentColor;animation:wheel 1.6s ease-in-out infinite}
+@keyframes wheel{60%{transform:translateY(12px);opacity:0}}
+</style>
+<header class="intro" id="intro">
+  <canvas id="peek" aria-hidden="true"></canvas>
+  <i class="ring"></i><i class="ring"></i><i class="ring"></i>
+  <div class="txt" id="itxt">
+    <h1>Stacey Annan</h1>
+    <p>Full-stack developer and M.S. CS &amp; AI student at Boston University, building safe, reliable AI tools.</p>
+  </div>
+</header>
+
+<section id="pond" aria-label="Koi pond of projects">
+  <div class="pond" id="pondbox">
+    <canvas id="cv" aria-hidden="true"></canvas>
+    <button class="allb" id="allb">All projects</button>
+    <div class="bottom">
+      <p class="tip">Every koi is a project. Tap one to open it, or tap the water to feed them.</p>
+      <div class="ctrl" role="group" aria-label="Show koi by type">
+    <button id="f-all" data-f="all" aria-pressed="true"><i style="background:conic-gradient(#fbf7ef 0 25%,#ff8a2a 0 50%,#f3c64a 0 75%,#1d1d22 0)"></i>All koi</button>
+    <button id="f-ai" data-f="ai" aria-pressed="false"><i style="background:radial-gradient(circle at 40% 40%,#e8432e 35%,#fbf7ef 36%)"></i>AI</button>
+    <button id="f-fs" data-f="fs" aria-pressed="false"><i style="background:#ff8a2a"></i>Full-stack</button>
+    <button id="f-sys" data-f="sys" aria-pressed="false"><i style="background:#f3c64a"></i>Systems &amp; testing</button>
+    <button id="f-ios" data-f="ios" aria-pressed="false"><i style="background:radial-gradient(circle at 40% 40%,#ff7a2e 35%,#1d1d22 36%)"></i>iOS</button>
+  </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.dark{background:var(--band);color:#e6fff4}
+#about{background:linear-gradient(180deg,var(--band) 0%,var(--band) 62%,#10314c 100%);padding-bottom:clamp(90px,10vw,150px)}
+.dark h2{color:var(--mint)}
+.about p:not(.pad p){font-size:clamp(17px,1.7vw,20px);margin:0 0 clamp(40px,6vw,80px);max-width:60ch}
+.pads{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(28px,4.5vw,64px) clamp(16px,3vw,44px)}
+.pad{position:relative;aspect-ratio:1/.9;display:grid;place-items:center;text-align:center;padding:16% 15%;color:#0d2a23;translate:var(--x,0) var(--y,0);scale:var(--s,1);transition:scale .3s}
+.pad::before{content:"";position:absolute;inset:0;border-radius:50%;background:repeating-conic-gradient(from var(--r,0deg),rgba(255,255,255,.14) 0 1deg,transparent 1deg 40deg),radial-gradient(circle at 40% 35%,#b6e6ae,#6fbb73 58%,#3d8b4e);box-shadow:0 12px 0 rgba(0,0,0,.22),inset 0 -8px 16px rgba(0,60,20,.25);-webkit-mask:radial-gradient(circle closest-side,#000 74%,transparent 75%),conic-gradient(from var(--r,0deg),transparent 0 24deg,#000 24deg);-webkit-mask-composite:source-over;mask:radial-gradient(circle closest-side,#000 74%,transparent 75%),conic-gradient(from var(--r,0deg),transparent 0 24deg,#000 24deg);mask-composite:add;}
+.pad:hover{scale:calc(var(--s,1)*1.05)}
+.pad>div{position:relative}
+.pad{animation:drift var(--dur,7s) ease-in-out infinite alternate;animation-delay:var(--d,0s)}
+@keyframes drift{0%{transform:translate(0,0) rotate(0deg)}33%{transform:translate(5px,-7px) rotate(2.5deg)}66%{transform:translate(-4px,-2px) rotate(-1.5deg)}100%{transform:translate(3px,5px) rotate(1deg)}}
+.pad h3{font-size:clamp(18px,1.8vw,22px);margin-bottom:4px}
+.pad p{margin:0;font-size:clamp(13px,1.15vw,15px);line-height:1.35;font-weight:600}
+.pad .lotus{position:absolute;width:30%;aspect-ratio:1;right:2%;top:0;pointer-events:none}
+.pads li:nth-child(1){--dur:6.5s;--x:0px;--y:10px;--r:200deg;--d:-1s}
+.pads li:nth-child(2){--dur:8s;--x:14px;--y:-18px;--r:120deg;--s:.96;--d:-3s}
+.pads li:nth-child(3){--dur:7s;--x:-6px;--y:26px;--r:300deg;--d:-2s}
+.pads li:nth-child(4){--dur:9s;--x:10px;--y:-6px;--r:40deg;--s:.94;--d:-4s}
+.pads li:nth-child(5){--dur:7.5s;--x:-14px;--y:-12px;--r:250deg;--s:.95;--d:-2.5s}
+.pads li:nth-child(6){--dur:6s;--x:16px;--y:20px;--r:160deg;--d:-.5s}
+.pads li:nth-child(7){--dur:8.5s;--x:-10px;--y:-4px;--r:340deg;--s:.92;--d:-3.5s}
+.pads li:nth-child(8){--dur:7.2s;--x:8px;--y:24px;--r:80deg;--d:-1.5s}
+@media(max-width:900px){.pads{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.pads{grid-template-columns:minmax(0,1fr);gap:18px}.pads li.pad:nth-child(n){--x:0px;--y:0px;width:min(290px,82%)}.pads li.pad:nth-child(odd){justify-self:start}.pads li.pad:nth-child(even){justify-self:end}.pad{padding:17% 16%}.pad p{font-size:14px}.pad h3{font-size:19px}}
+#about{overflow-x:clip}
+@media(max-width:480px){.pad{padding:15% 12%}.pad p{font-size:12.5px}.pad h3{font-size:16px}}
+</style>
+<section class="band dark about" id="about"><div class="in">
+  <h2>About me</h2>
+  <p>I'm a developer who likes shipping finished things: full-stack apps, AI tools and the tests that keep them honest. I'm earning my master's in Computer Science and AI at Boston University, focused on building AI that is safe, reliable and useful to real people.</p>
+  <ul class="pads"><li class="pad"><svg class="lotus" viewBox="0 0 40 40" aria-hidden="true"><ellipse cx="20" cy="11" rx="5" ry="10" fill="#f4ece0" transform="rotate(0 20 20)"/><ellipse cx="20" cy="11" rx="5" ry="10" fill="#fff" transform="rotate(45 20 20)"/><ellipse cx="20" cy="11" rx="5" ry="10" fill="#f4ece0" transform="rotate(90 20 20)"/><ellipse cx="20" cy="11" rx="5" ry="10" fill="#fff" transform="rotate(135 20 20)"/><ellipse cx="20" cy="11" rx="5" ry="10" fill="#f4ece0" transform="rotate(180 20 20)"/><ellipse cx="20" cy="11" rx="5" ry="10" fill="#fff" transform="rotate(225 20 20)"/><ellipse cx="20" cy="11" rx="5" ry="10" fill="#f4ece0" transform="rotate(270 20 20)"/><ellipse cx="20" cy="11" rx="5" ry="10" fill="#fff" transform="rotate(315 20 20)"/><circle cx="20" cy="20" r="4" fill="#ffd24a"/></svg><div><h3>Education</h3><p>M.S. CS &amp; AI, Boston University, May 2028<br>B.S. CS, Lehman College (CUNY), 2025</p></div></li><li class="pad"><div><h3>Coursework</h3><p>Applied Machine Learning, Cloud Computing, GPU Computing, Scalable Data Analytics</p></div></li><li class="pad"><div><h3>Languages</h3><p>Python, TypeScript, Java, Swift, C++, JavaScript, SQL, HTML/CSS, Bash</p></div></li><li class="pad"><div><h3>Frameworks</h3><p>React, Spring Boot, Next.js, SwiftUI, UIKit, Flask, REST APIs</p></div></li><li class="pad"><div><h3>Data &amp; DevOps</h3><p>PostgreSQL, Supabase, Docker, Git, GitHub Actions (CI)</p></div></li><li class="pad"><svg class="lotus" viewBox="0 0 40 40" aria-hidden="true"><ellipse cx="20" cy="11" rx="5" ry="10" fill="#f4ece0" transform="rotate(0 20 20)"/><ellipse cx="20" cy="11" rx="5" ry="10" fill="#fff" transform="rotate(45 20 20)"/><ellipse cx="20" cy="11" rx="5" ry="10" fill="#f4ece0" transform="rotate(90 20 20)"/><ellipse cx="20" cy="11" rx="5" ry="10" fill="#fff" transform="rotate(135 20 20)"/><ellipse cx="20" cy="11" rx="5" ry="10" fill="#f4ece0" transform="rotate(180 20 20)"/><ellipse cx="20" cy="11" rx="5" ry="10" fill="#fff" transform="rotate(225 20 20)"/><ellipse cx="20" cy="11" rx="5" ry="10" fill="#f4ece0" transform="rotate(270 20 20)"/><ellipse cx="20" cy="11" rx="5" ry="10" fill="#fff" transform="rotate(315 20 20)"/><circle cx="20" cy="20" r="4" fill="#ffd24a"/></svg><div><h3>AI</h3><p>OpenAI API, LLM request parsing, AI fallbacks and safety guardrails</p></div></li><li class="pad"><div><h3>Testing</h3><p>pytest, JUnit, Mockito, Testcontainers</p></div></li><li class="pad"><div><h3>Certifications</h3><p>IBM Intro to Software Engineering; CodePath iOS Development</p></div></li></ul>
+</div></section>
+
+<style>
+.water{background:linear-gradient(180deg,#10314c 0%,#0d2640 60%,var(--band) 100%);color:#e6fff4;padding-bottom:clamp(140px,14vw,220px)}
+.water h2{color:#fff}
+.stones{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:28px 20px}
+.stones li{text-align:center}
+.st{width:110px;max-width:100%;height:74px;margin:0 auto 14px;border-radius:50% 48% 52% 46%/58% 54% 46% 42%;background:radial-gradient(ellipse at 35% 30%,#d7e0db,#98a8a0 60%,#6f8179);box-shadow:0 8px 0 rgba(0,0,0,.25),0 0 0 6px rgba(255,255,255,.12);display:grid;place-items:center;font-family:var(--disp);font-weight:700;font-size:22px;color:#0d2a23;border:0}
+.stones li:nth-child(even) .st{translate:0 18px}
+.stones li.now .st{background:radial-gradient(ellipse at 35% 30%,#ffd2b3,#ff9a5c 60%,#e8662a);box-shadow:0 8px 0 rgba(0,0,0,.25),0 0 0 6px rgba(255,255,255,.35)}
+.stones li.next .st{opacity:.75}
+#pop{cursor:pointer;animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-6px)}}
+.stones b{display:block;font-family:var(--disp);font-size:21px;line-height:1.1;margin-top:18px}
+.stones span{font-size:15px}
+@media(max-width:700px){.stones{grid-template-columns:minmax(0,1fr)}.stones li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:2px 16px;text-align:left;align-items:center}.stones li .st{grid-row:1/3}.stones li span{grid-column:2}.stones li:nth-child(even) .st{translate:24px 0}.st{width:84px;height:58px;margin:0}.stones b{margin-top:0}}
+.conf{position:fixed;width:10px;height:10px;border-radius:50%;pointer-events:none;z-index:60}
+</style>
+<section class="band water" id="journey"><div class="in">
+  <h2>Stepping stones</h2>
+  <ol class="stones">
+    <li><div class="st">21</div><b>IT Help Desk Assistant</b><span>Lehman College, 2021 to 2023</span></li>
+    <li><div class="st">24</div><b>iOS development</b><span>CodePath program, then research assistant building iOS apps at Lehman</span></li>
+    <li><div class="st">25</div><b>B.S. Computer Science</b><span>Lehman College (CUNY), Jan 2025</span></li>
+    <li class="now"><div class="st">Now</div><b>M.S. CS &amp; AI</b><span>Boston University, building AI projects</span></li>
+    <li class="next"><div class="st">28</div><b>Graduation</b><span>M.S. expected May 2028</span></li>
+    <li class="next"><button class="st" id="pop" aria-label="Celebrate: AI engineer">AI</button><b>AI engineer</b><span>The other side of the pond (tap the stone)</span></li>
+  </ol>
+</div></section>
+
+<style>
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 56px;align-items:center}
+.contact p{font-size:clamp(17px,1.7vw,20px);max-width:40ch}
+#contact h2{color:var(--mint)}
+.cards{display:grid;gap:18px}
+.cards a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 20px;min-height:64px;background:var(--paper);color:#0d2a23;border-radius:999px;text-decoration:none;box-shadow:0 6px 0 #2f6f8f;transition:translate .15s,box-shadow .15s}
+.cards a:hover{translate:0 -3px;box-shadow:0 9px 0 var(--koi)}
+.cards strong{font-family:var(--disp);font-size:22px}
+.cards span{overflow-wrap:anywhere;text-align:right}
+.copy{justify-self:start;min-height:44px;padding:0 18px;border-radius:999px;border:2px solid #9fe8c8;background:transparent;color:#e6fff4;font-weight:800}
+footer{padding:20px max(5vw,16px);font-size:14px;background:#08141f;color:#8fb3c4}
+@media(max-width:760px){.contact{grid-template-columns:minmax(0,1fr)}}
+</style>
+<style>
+#resume{background:var(--band);color:#e6fff4}
+.rs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:32px 64px;align-items:center}
+.rs h2{font-size:clamp(48px,8vw,96px);font-weight:700;color:#fff;margin-bottom:14px}
+.rs p{font-size:clamp(18px,2vw,22px);margin:0 0 24px;max-width:34ch}
+.rs .row2{display:flex;flex-wrap:wrap;gap:12px}
+.rs .row2 a{min-height:52px;display:inline-flex;align-items:center;padding:0 24px;border-radius:999px;font-weight:800;text-decoration:none;font-size:17px}
+.rs .row2 a.go{background:var(--koi);color:#fff;box-shadow:0 5px 0 #b8501a}
+.rs .row2 a.ol{border:2px solid var(--mint);color:#e6fff4}
+.rs small{display:block;margin-top:14px;color:#8fb3c4;font-size:14px}
+.sheet{justify-self:center;width:min(300px,80%);aspect-ratio:8.5/11;background:#fbfffd;border-radius:6px;padding:9% 10%;box-shadow:0 24px 50px rgba(0,0,0,.45);rotate:4deg;color:#0d2a23;display:grid;align-content:start;gap:7px;text-decoration:none;transition:rotate .3s,translate .3s}
+.sheet:hover{rotate:0deg;translate:0 -6px}
+.sheet b{font-family:var(--disp);font-size:clamp(18px,2vw,24px)}
+.sheet i{display:block;height:7px;border-radius:4px;background:#d9e6df}
+.sheet i.h{height:9px;width:40%;background:#2f6f8f;margin-top:8px}
+.sheet i.s{width:70%}.sheet i.t{width:85%}
+@media(max-width:760px){.rs{grid-template-columns:minmax(0,1fr)}.sheet{width:200px;rotate:3deg}}
+</style>
+<section class="band" id="resume"><div class="in rs">
+  <div>
+    <h2>Resume</h2>
+    <p>Need the full story? View or download my latest resume.</p>
+    <div class="row2"><a class="go" href="resume.pdf">View my resume</a><a class="ol" href="resume.pdf">Download PDF</a></div>
+    <small>Opens as a PDF you can save or print.</small>
+  </div>
+  <a class="sheet" href="resume.pdf" aria-label="Open resume PDF"><b>Stacey Annan</b><i class="s"></i><i class="h"></i><i></i><i class="t"></i><i></i><i class="h"></i><i class="t"></i><i></i><i class="s"></i><i class="h"></i><i></i><i class="t"></i></a>
+</div></section>
+
+<section class="band" id="contact" style="background:linear-gradient(180deg,var(--band) 0%,#08141f 100%);color:#e6fff4;padding-bottom:clamp(110px,12vw,180px)"><div class="in contact">
+  <div><h2>Say hi</h2><p>Want to talk about a project, swap ideas, or just say hi? Here's where to find me.</p></div>
+  <div class="cards">
+    <a href="https://github.com/StaceyA132"><strong>GitHub</strong><span>StaceyA132 →</span></a>
+    <a href="https://linkedin.com/in/stacey-annan"><strong>LinkedIn</strong><span>in/stacey-annan →</span></a>
+    <a href="mailto:staceyannan28@gmail.com"><strong>Email</strong><span>staceyannan28@gmail.com</span></a>
+    <button class="copy" id="copy">Copy my email</button>
+  </div>
+</div></section>
+<footer>© 2026 Stacey Annan</footer>
+
+<style>
+dialog{border:0;padding:0;background:transparent;max-width:min(560px,calc(100vw - 24px));width:100%;color:#0d2a23}
+dialog::backdrop{background:rgba(6,28,23,.7)}
+dialog[open] .card{animation:float .5s cubic-bezier(.2,1.3,.4,1)}
+@keyframes float{from{transform:translateY(50px) scale(.9) rotate(-4deg);opacity:0}}
+.card{position:relative;background:radial-gradient(circle at 20% 0%,#e9fbf2,var(--paper) 60%);border-radius:36px;max-height:calc(100dvh - 40px);overflow:auto;box-shadow:0 0 0 8px #3f9a5a,0 0 0 12px #2f7d5b}
+.card .top{display:flex;justify-content:space-between;align-items:center;padding:14px 14px 0 24px;font-weight:800;font-size:14px}
+.card .top i{display:inline-block;width:14px;height:14px;border-radius:50%;margin-right:8px;vertical-align:-2px}
+.card .top button{background:#dff3e9;border:0;width:44px;height:44px;border-radius:50%;font-size:24px;color:#0d2a23}
+.body{padding:6px 24px 8px}
+#d-img{display:block;width:calc(100% - 32px);margin:8px 16px 6px;aspect-ratio:16/10;object-fit:cover;object-position:top;border-radius:20px;border:3px solid #d9f6ea}
+#d-img[hidden]{display:none}
+.body h3{font-size:clamp(30px,6vw,42px);margin-bottom:10px}
+.body p{margin:0 0 14px;font-size:16px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
+.chips span{padding:3px 12px;font-weight:700;border-radius:999px;background:#d9f6ea;font-size:14px}
+.apps{list-style:none;margin:0 0 16px;padding:0;display:grid;gap:8px}
+.apps a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:10px 14px;border:2px solid #b9d4c6;border-radius:16px;text-decoration:none;background:#fff}
+.apps a:hover{border-color:var(--koi)}
+.apps b{font-family:var(--disp);font-size:18px}.apps small{grid-column:1;font-size:14px}.apps span{grid-row:1/3;grid-column:2;align-self:center;font-weight:800}
+.act{display:flex;flex-wrap:wrap;gap:8px;padding:0 24px 24px}
+.act a,.act button{border-radius:999px;min-height:44px;display:inline-flex;align-items:center;padding:0 18px;border:2px solid #0d2a23;background:#fff;font-weight:800;text-decoration:none;color:#0d2a23}
+.act a{background:var(--koi);border-color:var(--koi);color:#fff}
+.act a.story-btn{background:#fff;color:#0d2a23;border-color:#0d2a23}
+.act a[hidden]{display:none}
+.act .sp{flex:1}
+</style>
+<dialog id="alld" aria-labelledby="all-h"><div class="card"><div class="top"><span id="all-h">All projects</span><button id="all-x" aria-label="Close">×</button></div><ul class="alll" id="alll"></ul></div></dialog>
+<dialog id="dlg" aria-labelledby="d-name">
+  <div class="card">
+    <div class="top"><span><i id="d-dot"></i><span id="d-line"></span></span><button id="d-x" aria-label="Close">×</button></div>
+    <img id="d-img" alt="" hidden><div class="body"><h3 id="d-name"></h3><p id="d-desc"></p><div class="chips" id="d-chips"></div><ul class="apps" id="d-apps"></ul></div>
+    <div class="act"><a id="d-code" href="#">View code →</a><span class="sp"></span><button id="d-prev">← Prev</button><button id="d-next">Next →</button></div>
+  </div>
+</dialog>
+
+<style>
+.ask{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:30;display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.ask>button{width:56px;height:56px;border-radius:50%;border:0;background:var(--koi);color:#fff;box-shadow:0 4px 0 #b8501a,0 6px 18px rgba(0,0,0,.3);display:grid;place-items:center;padding:0}
+.ask>button svg{width:28px;height:28px}
+.ask>button .x{display:none;font-size:28px;line-height:1;font-weight:700}
+.ask>button[aria-expanded=true] svg{display:none}.ask>button[aria-expanded=true] .x{display:block}
+.panel{border-radius:24px;overflow:hidden;width:min(360px,calc(100vw - 32px));background:var(--paper);color:#0d2a23;box-shadow:0 0 0 4px #2f7d5b,0 12px 30px rgba(0,0,0,.25);display:none}
+.panel.open{display:block;animation:float .35s ease-out}
+.panel .hd{background:#2f7d5b;color:#fff;font-family:var(--disp);font-weight:700;font-size:20px;padding:10px 16px}
+.log{max-height:300px;overflow:auto;padding:12px;display:flex;flex-direction:column;gap:8px;font-size:15px}
+.msg{padding:8px 12px;border-radius:16px;max-width:88%}
+.msg.me{align-self:flex-end;background:#0d2a23;color:#fff;border-bottom-right-radius:4px}
+.msg.her{align-self:flex-start;background:#d9f6ea;border-bottom-left-radius:4px}
+.msg.her button{background:none;border:0;padding:0;text-decoration:underline;font-weight:800}
+.qs{display:flex;flex-wrap:wrap;gap:6px;padding:0 12px 12px}
+.qs button{min-height:40px;padding:0 12px;border:2px solid #b9d4c6;border-radius:999px;background:#fff;font-size:14px;font-weight:700}
+.rip{position:fixed;width:8px;height:8px;margin:-4px 0 0 -4px;border:2px solid var(--koi);border-radius:50%;pointer-events:none;z-index:50;animation:rp .8s ease-out forwards}
+@keyframes rp{to{transform:scale(4.5);opacity:0}}
+</style>
+<div class="ask">
+  <div class="panel" id="panel" role="dialog" aria-label="Quick questions">
+    <div class="hd">Ask Stacey</div>
+    <div class="log" id="log" aria-live="polite"><div class="msg her">Hi! Pick a question and I'll answer.</div></div>
+    <div class="qs" id="qs"></div>
+  </div>
+  <button id="askbtn" aria-expanded="false" aria-controls="panel" aria-label="Ask me anything" title="Ask me anything"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M9 11h.01M12 11h.01M15 11h.01" stroke-width="3"/></svg><span class="x" aria-hidden="true">×</span></button>
+</div>
+
+<script>
+{
+const GH='https://github.com/StaceyA132/';
+const LINES={ai:'AI',fs:'Full-stack',sys:'Systems & testing',ios:'iOS'};
+const KC={ai:{b:'#fbf7ef',s:['#e8432e','#e8432e','#f06a3a']},fs:{b:'#ff8a2a',s:['#ffd24a','#fff1d6']},sys:{b:'#f3c64a',s:['#fff3c4','#ffde7a']},ios:{b:'#1d1d22',s:['#ff7a2e','#fbf7ef','#ff7a2e']}};
+const DOT={ai:'#e8432e',fs:'#ff8a2a',sys:'#f3c64a',ios:'#1d1d22'};
+const P=[
+ {n:'PlanWise',l:'ai',d:'A pay-over-time app that computes installment plans, interest and total cost upfront. Its AI plan assistant rejects invented numbers and falls back safely if the AI service is down, backed by 80+ JUnit, Mockito and Testcontainers tests gated by GitHub Actions CI.',s:['Java','Spring Boot','React','PostgreSQL','OpenAI API','JUnit','GitHub Actions'],u:GH+'PlanWise'},
+ {n:'EmployeeHub',l:'fs',d:'A full-stack employee management system: a React frontend, Java Spring Boot REST APIs and PostgreSQL in Docker, with secure CRUD across the employee lifecycle. It has an analytics dashboard with 5+ live metrics, search, filtering and pagination, and 17 automated pytest API tests.',s:['Java','Spring Boot','React','TypeScript','PostgreSQL','Docker','pytest'],u:GH+'EmployeeHub'},
+ {n:'Health Finder',full:'Community Health Resource Finder',l:'ai',d:'A Next.js web app and SwiftUI iOS app on one shared API that find clinics, food banks and shelters nationwide. It pulls live OpenStreetMap data with retries and caching, falls back to verified Supabase listings, and uses an AI helper that turns plain requests into search filters while sending emergencies straight to 911 and 988. Covered by 23 tests.',s:['React','Next.js','TypeScript','SwiftUI','OpenAI API','Supabase'],u:GH+'community-health-resource-finder'},
+ {n:'GamePulse',l:'fs',d:'Turns live game events into push notifications and social media captions, simulating real-time sports content generation from structured event data.',s:['React','JavaScript'],u:GH+'Game-Pulse'},
+ {n:'Subway Sim',full:'Subway Network Sim',l:'sys',d:'Simulates a subway network with trains, signals, switches and track occupancy. It detects faults and conflicts, logs every event and shows alerts on an operations dashboard.',s:['Python','Simulation','Dashboards'],u:GH+'Subway-Network-Stim'},
+ {n:'Viberate',l:'fs',d:'Vibe-first movie and TV ratings: tag titles with vibes, share spoiler-safe reactions and compare taste alignment with friends.',s:['TypeScript','React'],u:GH+'Viberate'},
+ {n:'Maze Navigator',full:'AI Maze Navigator',l:'ai',d:'Build a maze, drop in obstacles and watch an AI agent find the target, with classic pathfinding algorithms animated step by step.',s:['JavaScript','Pathfinding','Visualization'],u:GH+'AI-Maze-Navigator'},
+ {n:'World Map',full:'Interactive World Map Dashboard',l:'fs',d:'A real-time dashboard of 500+ geospatial data points across earthquake, weather and flight data, with filtering, clustering and heatmaps, plus validation that keeps it reliable when third-party APIs send messy data.',s:['Python','JavaScript','Leaflet','SwiftUI'],u:GH+'Interactive-World-Map-Dashboard'},
+ {n:'Test Framework',full:'Automated Test Framework',l:'sys',d:'A Python framework that simulates hardware diagnostics, running test suites on device parameters like voltage, temperature and signal strength.',s:['Python','Test automation'],u:GH+'Automated-Test-Framework'},
+ {n:'SmartLesson',l:'ai',d:'An adaptive micro-lesson platform that sends personalized, context-aware learning prompts, using simulated user behavior and data-driven scheduling.',s:['Python','Personalization','Scheduling'],u:GH+'Smart-Lesson'},
+ {n:'Data Lifecycle',full:'Enterprise Data Lifecycle Manager',l:'sys',d:'A simple, technical backend for managing the customer data lifecycle in enterprises.',s:['Java','Spring Boot','PostgreSQL'],u:GH+'Enterprise-Data-Lifecycle-Manager'},
+ {n:'Next AI project',full:'Next AI project',l:'ai',baby:true,d:'A new Python AI project, in progress. This little koi grows into a full-size one when it ships.',s:['Python','AI'],u:'https://github.com/StaceyA132'},
+ {n:'iOS Apps',full:'iOS app collection',l:'ios',d:'Five Swift apps in one school of fish. Open any of them to see the code.',s:['Swift','iOS'],u:'https://github.com/StaceyA132?tab=repositories&language=swift',apps:[['MovieExplorer','Movie browsing app','MovieExplorer'],['Task app','Task manager app','Taskapp'],['Trivia','Trivia quiz game','Trivia2'],['Recipe app','Native UIKit app with 100+ recipes, type-safe API decoding, saved favorites and async image loading','recipe-app'],['Digimon browser','Digimon browsing app','digimon-app']]}
+];
+const $=id=>document.getElementById(id);
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let seed=7;const rnd=()=>{seed=(seed*16807)%2147483647;return (seed-1)/2147483646};
+/* pond */
+const box=$('pondbox'),cv=$('cv'),mctx=cv.getContext('2d');let ctx=mctx;
+const bg=document.createElement('canvas'),top=document.createElement('canvas');
+let W=0,H=0,dpr=1,S=1;
+const PROF=[.5,.82,1,.98,.88,.74,.58,.44,.32,.22,.15];
+const fish=P.map((p,i)=>({p,i,x:0,y:0,a:rnd()*6.28,v:38+rnd()*22,ph:rnd()*6.28,pts:[],dim:false,
+ spots:Array.from({length:3+Math.floor(rnd()*3)},()=>({t:.8+rnd()*6.5,o:(rnd()-.5)*1.3,r:.45+rnd()*.5,c:KC[p.l].s[Math.floor(rnd()*KC[p.l].s.length)]}))}));
+let pads=[],ripples=[],food=[],drops=[],ptr=null,avoid=null;
+const night=true;
+const flies=Array.from({length:16},(_,k)=>({x:Math.random(),y:Math.random(),p:Math.random()*6.28,s:.6+Math.random()*.8}));
+const drawBG=()=>{
+ for(const c of [bg,top]){c.width=W*dpr;c.height=H*dpr}
+ let g=bg.getContext('2d');g.setTransform(dpr,0,0,dpr,0,0);
+ let gr=g.createRadialGradient(W*.5,H*.45,20,W*.5,H*.5,Math.max(W,H)*.75);const N=night;gr.addColorStop(0,N?'#1d4f6e':'#2e9a80');gr.addColorStop(.6,N?'#10314c':'#1a7563');gr.addColorStop(1,N?'#071a2b':'#0e4a3f');g.fillStyle=gr;g.fillRect(0,0,W,H);
+ seed=99;
+ g.globalAlpha=.08;g.strokeStyle='#ffffff';g.lineWidth=2;
+ for(let k=0;k<18;k++){const x=rnd()*W,y=rnd()*H,r=30+rnd()*70;g.beginPath();g.ellipse(x,y,r,r*.45,rnd()*3,0,Math.PI*1.3);g.stroke()}
+ g.globalAlpha=1;
+ const rock=(x,y,r)=>{let gg=g.createRadialGradient(x-r*.3,y-r*.3,r*.1,x,y,r);gg.addColorStop(0,N?'#7b8a94':'#b9c6bf');gg.addColorStop(1,N?'#27323b':'#5d6f67');g.fillStyle='rgba(0,0,0,.25)';g.beginPath();g.ellipse(x+6,y+8,r,r*.8,0,0,7);g.fill();g.fillStyle=gg;g.beginPath();g.ellipse(x,y,r,r*.8,rnd()*.6,0,7);g.fill()};
+ for(let y=20;y<H;y+=46+rnd()*40){rock(-12+rnd()*12,y,24+rnd()*20);rock(W+12-rnd()*12,y,24+rnd()*20)}
+ g=top.getContext('2d');g.setTransform(dpr,0,0,dpr,0,0);
+ const m=Math.min(W,H);
+ pads=[[.13,.26,.11,1],[.87,.22,.09,0],[.8,.8,.12,1],[.2,.82,.075,0],[.55,.14,.06,0],[.42,.88,.07,0]].map(q=>({x:q[0]*W,y:q[1]*H,r:q[2]*m,f:q[3]}));
+ for(const p of pads){const a0=rnd()*6.28;g.fillStyle='rgba(0,0,0,.22)';g.beginPath();g.moveTo(p.x+7,p.y+9);g.arc(p.x+7,p.y+9,p.r,a0+.35,a0+6.0);g.closePath();g.fill();
+  let pg=g.createRadialGradient(p.x-p.r*.3,p.y-p.r*.3,p.r*.1,p.x,p.y,p.r);pg.addColorStop(0,N?'#4f8a5c':'#7cc46d');pg.addColorStop(1,N?'#173a26':'#2f7d3f');g.fillStyle=pg;g.beginPath();g.moveTo(p.x,p.y);g.arc(p.x,p.y,p.r,a0+.35,a0+6.0);g.closePath();g.fill();
+  g.strokeStyle='rgba(255,255,255,.18)';g.lineWidth=1.5;for(let k=0;k<6;k++){const a=a0+.7+k*.9;g.beginPath();g.moveTo(p.x,p.y);g.lineTo(p.x+Math.cos(a)*p.r*.85,p.y+Math.sin(a)*p.r*.85);g.stroke()}
+  if(p.f&&N){let lg=g.createRadialGradient(p.x,p.y,0,p.x,p.y,p.r*1.3);lg.addColorStop(0,'rgba(255,236,170,.55)');lg.addColorStop(1,'rgba(255,236,170,0)');g.fillStyle=lg;g.beginPath();g.arc(p.x,p.y,p.r*1.3,0,7);g.fill()}
+  if(p.f){for(let k=0;k<8;k++){const a=k*.785;g.fillStyle=k%2?'#fff':'#f7efe4';g.beginPath();g.ellipse(p.x+Math.cos(a)*p.r*.22,p.y+Math.sin(a)*p.r*.22,p.r*.26,p.r*.11,a,0,7);g.fill()}g.fillStyle='#ffd24a';g.beginPath();g.arc(p.x,p.y,p.r*.1,0,7);g.fill()}}
+};
+const resize=()=>{const r=box.getBoundingClientRect();const nw=r.width,nh=r.height;if(!nw)return;const first=!W;W=nw;H=nh;dpr=Math.min(2,devicePixelRatio||1);cv.width=W*dpr;cv.height=H*dpr;S=Math.max(.7,Math.min(1.3,W/950));drawBG();
+ fish.forEach(f=>{if(first||f.x>W||f.y>H){f.x=60+rnd()*(W-120);f.y=60+rnd()*(H-120)}const k=f.p.baby?.55:1;f.seg=9*S*k;f.w=13*S*k;f.pts=PROF.map((_,k)=>({x:f.x-Math.cos(f.a)*k*f.seg,y:f.y-Math.sin(f.a)*k*f.seg}))})};
+const ro=new ResizeObserver(resize);ro.observe(box);
+const ang=(a)=>{while(a>Math.PI)a-=6.283;while(a<-Math.PI)a+=6.283;return a};
+const step=(dt,t)=>{
+ for(const f of fish){
+  let want=f.a+Math.sin(t*.35+f.ph)*.9*dt*3,sp=f.v*(f.dim?.6:1)*(reduce?.15:1),turn=1.4;
+  const m=70*S;
+  if(f.x<m||f.x>W-m||f.y<m||f.y>H-m){want=Math.atan2(H/2-f.y,W/2-f.x);turn=2.2}
+  else if(avoid&&f.x>avoid.x0&&f.x<avoid.x1&&f.y>avoid.y0&&f.y<avoid.y1){want=Math.atan2(f.y-(avoid.y0+avoid.y1)/2+(avoid.y1-avoid.y0),f.x-(avoid.x0+avoid.x1)/2);turn=3;sp*=1.3}
+  else if(!f.dim&&food.length){let best=null,bd=1e9;for(const p of food){const d=Math.hypot(p.x-f.x,p.y-f.y);if(d<bd){bd=d;best=p}}if(bd<420){want=Math.atan2(best.y-f.y,best.x-f.x);sp*=1.8;turn=2.6;if(bd<14*S){best.eat=1;ripples.push({x:best.x,y:best.y,r:4,l:1})}}}
+  else if(!f.dim&&ptr){const d=Math.hypot(ptr.x-f.x,ptr.y-f.y);if(d<170){want=Math.atan2(ptr.y-f.y,ptr.x-f.x);sp*=1.15}}
+  const da=ang(want-f.a);f.a+=Math.max(-turn*dt,Math.min(turn*dt,da));
+  const h=f.a+Math.sin(t*(4+sp/20)+f.ph)*.22;
+  f.x+=Math.cos(h)*sp*dt;f.y+=Math.sin(h)*sp*dt;
+  f.pts[0].x=f.x;f.pts[0].y=f.y;
+  for(let k=1;k<f.pts.length;k++){const a=f.pts[k-1],b=f.pts[k];const dx=b.x-a.x,dy=b.y-a.y,l=Math.hypot(dx,dy)||1;b.x=a.x+dx/l*f.seg;b.y=a.y+dy/l*f.seg}
+ }
+ food=food.filter(p=>!p.eat&&(p.l-=dt*.08)>0);
+ ripples=ripples.filter(r=>(r.d>0?(r.d-=dt,true):(r.r+=60*dt,r.l-=dt*.9)>0));
+ drops=drops.filter(d=>(d.x+=d.vx*dt,d.z+=d.vz*dt,d.vz-=420*dt,d.z>0));
+};
+const outline=f=>{const L=[],R=[];f.pts.forEach((p,k)=>{const q=f.pts[Math.min(k+1,f.pts.length-1)],o=f.pts[Math.max(k-1,0)];const a=Math.atan2(o.y-q.y,o.x-q.x)+Math.PI/2,w=f.w*PROF[k];L.push([p.x+Math.cos(a)*w,p.y+Math.sin(a)*w]);R.push([p.x-Math.cos(a)*w,p.y-Math.sin(a)*w])});
+ const pts=[...L,...R.reverse()];ctx.beginPath();const h=f.pts[0],h1=f.pts[1],ha=Math.atan2(h.y-h1.y,h.x-h1.x);
+ ctx.moveTo((pts[0][0]+pts[1][0])/2,(pts[0][1]+pts[1][1])/2);
+ for(let k=1;k<pts.length;k++){const c=pts[k],n=pts[(k+1)%pts.length];if(k===pts.length-1){ctx.quadraticCurveTo(c[0],c[1],(c[0]+n[0])/2,(c[1]+n[1])/2)}else ctx.quadraticCurveTo(c[0],c[1],(c[0]+n[0])/2,(c[1]+n[1])/2)}
+ ctx.quadraticCurveTo(h.x+Math.cos(ha)*f.w*.9,h.y+Math.sin(ha)*f.w*.9,(pts[0][0]+pts[1][0])/2,(pts[0][1]+pts[1][1])/2);ctx.closePath()};
+const at=(f,t)=>{const k=Math.min(f.pts.length-2,Math.floor(t)),u=t-k,a=f.pts[k],b=f.pts[k+1];return {x:a.x+(b.x-a.x)*u,y:a.y+(b.y-a.y)*u,a:Math.atan2(a.y-b.y,a.x-b.x),w:f.w*(PROF[k]+(PROF[k+1]-PROF[k])*u)}};
+const fin=(f,t,side,len,wid,spread,flut)=>{const p=at(f,t);const a=p.a+Math.PI+side*spread+flut;ctx.beginPath();ctx.ellipse(p.x+Math.cos(p.a+side*Math.PI/2)*p.w*.7+Math.cos(a)*len*.5,p.y+Math.sin(p.a+side*Math.PI/2)*p.w*.7+Math.sin(a)*len*.5,len*.5,wid,a,0,7);ctx.fill()};
+const drawFish=(f,t)=>{const c=KC[f.p.l];ctx.globalAlpha=f.dim?.28:1;
+ const tl=f.pts[f.pts.length-1],tp=f.pts[f.pts.length-3],ta=Math.atan2(tl.y-tp.y,tl.x-tp.x),fl=Math.sin(t*6+f.ph)*.3;
+ ctx.fillStyle=c.b==='#1d1d22'?'rgba(40,40,48,.75)':'rgba(255,250,240,.6)';
+ for(const s of [-1,1]){ctx.beginPath();const a=ta+s*.45+fl,L=f.w*2.6;ctx.moveTo(tl.x,tl.y);ctx.quadraticCurveTo(tl.x+Math.cos(ta+s*.2)*L*.6,tl.y+Math.sin(ta+s*.2)*L*.6,tl.x+Math.cos(a)*L,tl.y+Math.sin(a)*L);ctx.quadraticCurveTo(tl.x+Math.cos(ta)*L*.55,tl.y+Math.sin(ta)*L*.55,tl.x,tl.y);ctx.fill()}
+ fin(f,2,-1,f.w*1.7,f.w*.42,.9,Math.sin(t*3+f.ph)*.25);fin(f,2,1,f.w*1.7,f.w*.42,.9,-Math.sin(t*3+f.ph)*.25);
+ fin(f,6.2,-1,f.w*.9,f.w*.25,.7,0);fin(f,6.2,1,f.w*.9,f.w*.25,.7,0);
+ outline(f);ctx.fillStyle=c.b;ctx.fill();ctx.save();ctx.clip();
+ for(const s of f.spots){const p=at(f,s.t);ctx.fillStyle=s.c;ctx.beginPath();ctx.ellipse(p.x+Math.cos(p.a+Math.PI/2)*s.o*p.w,p.y+Math.sin(p.a+Math.PI/2)*s.o*p.w,f.w*s.r*1.4,f.w*s.r,p.a,0,7);ctx.fill()}
+ const hp=at(f,1.5);ctx.strokeStyle='rgba(255,255,255,.35)';ctx.lineWidth=f.w*.35;ctx.lineCap='round';ctx.beginPath();ctx.moveTo(hp.x,hp.y);const mp=at(f,6);ctx.lineTo(mp.x,mp.y);ctx.stroke();
+ ctx.restore();
+ const e=at(f,.6);ctx.fillStyle='#10201b';for(const s of [-1,1]){ctx.beginPath();ctx.arc(e.x+Math.cos(e.a+s*Math.PI/2)*e.w*.62,e.y+Math.sin(e.a+s*Math.PI/2)*e.w*.62,1.8*S+.6,0,7);ctx.fill()}
+ ctx.globalAlpha=1};
+let last=0;
+const frame=t=>{t/=1000;const dt=Math.min(.05,t-last||0);last=t;if(W){step(dt,t);
+ ctx.setTransform(1,0,0,1,0,0);ctx.drawImage(bg,0,0);ctx.setTransform(dpr,0,0,dpr,0,0);
+ for(const p of food){ctx.fillStyle='#c98a4a';ctx.beginPath();ctx.arc(p.x,p.y,3.5,0,7);ctx.fill()}
+ ctx.save();ctx.translate(7*S,10*S);ctx.fillStyle='rgba(4,30,24,.35)';for(const f of fish){if(!f.dim){outline(f);ctx.fill()}}ctx.restore();
+ for(const f of fish)if(f.dim)drawFish(f,t);for(const f of fish)if(!f.dim)drawFish(f,t);
+ ctx.setTransform(1,0,0,1,0,0);ctx.drawImage(top,0,0);ctx.setTransform(dpr,0,0,dpr,0,0);
+ for(const d of drops){ctx.fillStyle='rgba(235,255,248,.9)';ctx.beginPath();ctx.arc(d.x,d.y-d.z,2.6,0,7);ctx.fill()}
+ for(const r of ripples){if(r.d>0)continue;ctx.strokeStyle=`rgba(255,255,255,${Math.max(0,r.l)*.7})`;ctx.lineWidth=2;ctx.beginPath();ctx.ellipse(r.x,r.y,r.r,r.r*.7,0,0,7);ctx.stroke()}
+ if(night)for(const f of flies){const fx=(f.x+Math.sin(t*.2*f.s+f.p)*.04)*W,fy=(f.y+Math.cos(t*.17*f.s+f.p)*.05)*H,a=.35+.65*Math.max(0,Math.sin(t*1.6*f.s+f.p));const fg=ctx.createRadialGradient(fx,fy,0,fx,fy,14);fg.addColorStop(0,`rgba(230,255,150,${a})`);fg.addColorStop(1,'rgba(230,255,150,0)');ctx.fillStyle=fg;ctx.beginPath();ctx.arc(fx,fy,14,0,7);ctx.fill();ctx.fillStyle=`rgba(250,255,210,${a})`;ctx.beginPath();ctx.arc(fx,fy,2,0,7);ctx.fill()}
+ ctx.font=`800 ${Math.round(12+S*2)}px Nunito, system-ui, sans-serif`;ctx.textAlign='center';ctx.textBaseline='middle';
+ for(const f of fish){if(f.dim)continue;const tw=ctx.measureText(f.p.n).width+16,x=Math.max(tw/2+4,Math.min(W-tw/2-4,f.x)),y=Math.max(14,f.y-f.w*2.4-8);ctx.fillStyle='rgba(8,32,27,.72)';ctx.beginPath();ctx.roundRect(x-tw/2,y-11,tw,22,11);ctx.fill();ctx.fillStyle='#f2fff8';ctx.fillText(f.p.n,x,y+1)}
+}
+ if(PW&&!(scrollY>innerHeight)){ctx=pctx;pctx.setTransform(1,0,0,1,0,0);pctx.clearRect(0,0,pc.width,pc.height);pctx.setTransform(dpr,0,0,dpr,0,0);
+  const sp0=reduce?.2:1;
+  for(const f of peek){
+   {const tx=PW*(.5+.42*Math.sin(t*.16*sp0+f.ph)),ty=PH*(.8+.3*Math.sin(t*.33*sp0+f.ph*2));const da=ang(Math.atan2(ty-f.y,tx-f.x)-f.a);f.a+=Math.max(-1.3*dt,Math.min(1.3*dt,da));const h=f.a+Math.sin(t*4.5+f.ph)*.2,sp=reduce?6:30;f.x+=Math.cos(h)*sp*dt;f.y+=Math.sin(h)*sp*dt}
+   f.pts[0].x=f.x;f.pts[0].y=f.y;for(let k=1;k<f.pts.length;k++){const a=f.pts[k-1],b=f.pts[k];const dx=b.x-a.x,dy=b.y-a.y,l=Math.hypot(dx,dy)||1;b.x=a.x+dx/l*f.seg;b.y=a.y+dy/l*f.seg}
+   ctx.save();ctx.translate(6*S,8*S);ctx.fillStyle='rgba(4,40,32,.25)';outline(f);ctx.fill();ctx.restore();
+   drawFish(f,t)}
+  ctx=mctx}
+ requestAnimationFrame(frame)};
+/* peeking koi */
+const pc=$('peek'),pctx=pc.getContext('2d');let PW=0,PH=0;
+const peek=[{l:'ai',x:.3,ph:0},{l:'fs',x:.7,ph:2.6}].map(q=>({p:{l:q.l},dim:false,ph:q.ph,a:-.4,x:0,y:0,pts:[],spots:Array.from({length:4},()=>({t:.8+rnd()*6.5,o:(rnd()-.5)*1.3,r:.45+rnd()*.5,c:KC[q.l].s[Math.floor(rnd()*KC[q.l].s.length)]}))}));
+const pr=new ResizeObserver(()=>{const r=pc.getBoundingClientRect();PW=r.width;PH=r.height;pc.width=PW*dpr;pc.height=PH*dpr;peek.forEach((f,i)=>{f.seg=10*S;f.w=14*S;f.x=PW*(i?.72:.28);f.y=PH*.85;f.pts=PROF.map((_,k)=>({x:f.x-Math.cos(f.a)*k*f.seg,y:f.y-Math.sin(f.a)*k*f.seg}))})});pr.observe(pc);
+requestAnimationFrame(frame);
+const pos=e=>{const r=cv.getBoundingClientRect();return {x:e.clientX-r.left,y:e.clientY-r.top}};
+cv.addEventListener('pointermove',e=>{if(e.pointerType==='mouse')ptr=pos(e)});
+cv.addEventListener('pointerleave',()=>{ptr=null});
+cv.addEventListener('click',e=>{const p=pos(e);let hit=null,bd=1e9;for(const f of fish){if(f.dim)continue;for(let k=0;k<7;k++){const q=f.pts[k],d=Math.hypot(q.x-p.x,q.y-p.y);if(d<bd){bd=d;hit=f}}}
+ ripples.push({x:p.x,y:p.y,r:4,l:1});
+ if(hit&&bd<f_hit()){splash(hit.x,hit.y);hit.a+=2.2;setTimeout(()=>open(hit.i),reduce?0:450)}
+ else{food.push({x:p.x+(Math.random()-.5)*10,y:p.y,l:1},{x:p.x+(Math.random()-.5)*16,y:p.y+(Math.random()-.5)*16,l:1})}});
+const f_hit=()=>Math.max(26,24*S+10);
+const splash=(x,y)=>{for(let k=0;k<3;k++)ripples.push({x,y,r:6,l:1,d:k*.15});if(!reduce)for(let k=0;k<16;k++){const a=Math.random()*6.28,v=40+Math.random()*90;drops.push({x,y,vx:Math.cos(a)*v,z:1,vz:120+Math.random()*160})}};
+$('copy').addEventListener('click',async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText('staceyannan28@gmail.com');b.textContent='Copied!'}catch(_){b.textContent='staceyannan28@gmail.com'}setTimeout(()=>b.textContent='Copy my email',2200)});
+/* filters + list */
+const fbs=[...document.querySelectorAll('[data-f]')];
+fbs.forEach(b=>b.addEventListener('click',()=>{const f=b.dataset.f;fbs.forEach(x=>x.setAttribute('aria-pressed',x===b));fish.forEach(x=>x.dim=!(f==='all'||x.p.l===f))}));
+/* all projects */
+const alld=$('alld');
+$('alll').innerHTML=Object.keys(LINES).map(l=>`<li><h4><i style="background:${DOT[l]}"></i>${LINES[l]}</h4></li>`+P.map((p,i)=>p.l===l?`<li><button data-all="${i}">${p.full||p.n}<span>${p.baby?'In progress':'Open →'}</span></button></li>`:'').join('')).join('');
+$('allb').addEventListener('click',()=>alld.showModal());$('all-x').addEventListener('click',()=>alld.close());
+alld.addEventListener('click',e=>{if(e.target===alld){alld.close();return}const b=e.target.closest('[data-all]');if(b){alld.close();open(+b.dataset.all)}});
+/* dialog */
+const dlg=$('dlg');let cur=0;
+const fill=i=>{cur=i;const p=P[i];const im=$('d-img');if(p.img){im.src=p.img;im.alt='Screenshot of '+(p.full||p.n);im.hidden=false}else{im.hidden=true;im.removeAttribute('src')}$('d-dot').style.background=DOT[p.l];$('d-line').textContent=p.baby?'Baby koi, in progress':LINES[p.l]+' koi';$('d-code').textContent=p.baby?'Follow on GitHub →':'View code →';$('d-name').textContent=p.full||p.n;$('d-desc').textContent=p.d;$('d-chips').innerHTML=p.s.map(s=>`<span>${s}</span>`).join('');$('d-code').href=p.u;$('d-apps').innerHTML=(p.apps||[]).map(a=>`<li><a href="${GH+a[2]}"><b>${a[0]}</b><small>${a[1]}</small><span>Code →</span></a></li>`).join('')};
+const open=i=>{fill(i);if(!dlg.open)dlg.showModal()};
+const vis=()=>fish.filter(f=>!f.dim).map(f=>f.i);
+const go=d=>{const v=vis(),k=v.indexOf(cur);fill(v[(k+d+v.length)%v.length])};
+$('d-prev').addEventListener('click',()=>go(-1));$('d-next').addEventListener('click',()=>go(1));
+$('d-x').addEventListener('click',()=>dlg.close());
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+dlg.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)});
+/* ask */
+const Q=[
+ ['What is your best AI project?','Community Health Resource Finder. It turns plain-language requests into searches for free clinics, food banks and mental health services, with safety guardrails. <button data-o="2">Open it</button>'],
+ ['How do I reach you?','Email me at staceyannan28@gmail.com or find me on LinkedIn. My resume is in the menu.'],
+ ['What is your stack?','Python, Java, TypeScript and Swift; Spring Boot, React, Next.js and Flask; PostgreSQL, Supabase, Docker and GitHub Actions; the OpenAI API; and pytest, JUnit, Mockito and Testcontainers for testing.'],
+ ['Why a koi pond?','Each fish is one of my projects, colored by type. Tap one to open it, or tap the water and watch them come eat.'],
+ ['Where do you study?','I am getting my M.S. in Computer Science and AI at Boston University (expected May 2028). I earned my B.S. in Computer Science at Lehman College (CUNY).']
+];
+const log=$('log'),qs=$('qs'),panel=$('panel'),ab=$('askbtn');
+qs.innerHTML=Q.map((q,i)=>`<button data-q="${i}">${q[0]}</button>`).join('');
+const add=(h,c)=>{const m=document.createElement('div');m.className='msg '+c;m.innerHTML=h;log.appendChild(m);log.scrollTop=log.scrollHeight;return m};
+qs.addEventListener('click',e=>{const b=e.target.closest('[data-q]');if(!b)return;const q=Q[b.dataset.q];add(q[0],'me');const t=add('…','her');setTimeout(()=>{t.innerHTML=q[1];log.scrollTop=log.scrollHeight},reduce?0:600)});
+log.addEventListener('click',e=>{const b=e.target.closest('[data-o]');if(b)open(+b.dataset.o)});
+ab.addEventListener('click',()=>{const o=panel.classList.toggle('open');ab.setAttribute('aria-expanded',o);ab.setAttribute('aria-label',o?'Close questions':'Ask me anything')});
+/* intro fades as you scroll into the pond */
+const navEl=document.querySelector('nav');const navSet=()=>navEl.classList.toggle('night',scrollY>$('intro').offsetHeight-120);addEventListener('scroll',navSet,{passive:true});navSet();
+const it=$('itxt'),ib=$('intro');if(!reduce)addEventListener('scroll',()=>{const h=ib.offsetHeight,y=Math.min(1,scrollY/h);it.style.transform=`translateY(${y*-80}px) scale(${1-y*.12})`;it.style.opacity=1-y*1.2},{passive:true});
+/* ripple trail */
+if(!reduce){let lt=0;addEventListener('pointermove',e=>{if(e.pointerType!=='mouse'||e.target===cv)return;const t=performance.now();if(t-lt<90)return;lt=t;const s=document.createElement('span');s.className='rip';s.style.left=e.clientX+'px';s.style.top=e.clientY+'px';document.body.appendChild(s);s.addEventListener('animationend',()=>s.remove())})}
+/* celebrate */
+$('pop').addEventListener('click',e=>{const r=e.currentTarget.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2,C=['#ff8a2a','#fbf7ef','#f3c64a','#e8432e','#9fe8c8'];for(let i=0;i<36;i++){const c=document.createElement('div');c.className='conf';c.style.background=C[i%C.length];c.style.left=cx+'px';c.style.top=cy+'px';document.body.appendChild(c);if(reduce){setTimeout(()=>c.remove(),300);continue}const a=Math.random()*6.28,d=70+Math.random()*150;c.animate([{transform:'translate(0,0) scale(1)',opacity:1},{transform:`translate(${Math.cos(a)*d}px,${Math.sin(a)*d+100}px) scale(.4)`,opacity:0}],{duration:1100+Math.random()*500,easing:'cubic-bezier(.2,.7,.3,1)'}).onfinish=()=>c.remove()}});
+}
+</script>
+</body>
+</html>
