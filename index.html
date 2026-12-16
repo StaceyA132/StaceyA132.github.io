@@ -117,6 +117,11 @@ nav .links a:hover{text-decoration:underline;text-decoration-thickness:3px;text-
 .dark{background:var(--band);color:#e6fff4}
 #about{background:linear-gradient(180deg,var(--band) 0%,var(--band) 62%,#10314c 100%);padding-bottom:clamp(72px,8vw,120px)}
 .dark h2{color:var(--mint)}
+.about p.aboutlead{margin-bottom:24px}
+.acta{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 clamp(40px,6vw,72px)}
+.acta a{min-height:48px;display:inline-flex;align-items:center;padding:0 22px;border-radius:999px;font-weight:800;text-decoration:none}
+.acta .go{background:var(--koi);color:#fff;box-shadow:0 4px 0 #b8501a}
+.acta .ol{border:2px solid var(--mint);color:#e6fff4}
 .about p:not(.pad p){font-size:clamp(17px,1.7vw,20px);margin:0 0 clamp(40px,6vw,80px);max-width:60ch}
 .pads{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(28px,4.5vw,64px) clamp(16px,3vw,44px)}
 .pad{position:relative;aspect-ratio:1/.9;display:grid;place-items:center;text-align:center;padding:16% 15%;color:#0d2a23;translate:var(--x,0) var(--y,0);scale:var(--s,1);transition:scale .3s}
@@ -143,7 +148,8 @@ nav .links a:hover{text-decoration:underline;text-decoration-thickness:3px;text-
 </style>
 <section class="band dark about" id="about"><div class="in">
   <h2>About me</h2>
-  <p>I'm a developer based in New York, currently earning my master's in Computer Science and AI at Boston University. I love building things end to end, from web and iOS apps to AI tools, and writing the tests that keep them honest.</p>
+  <p class="aboutlead">I'm a developer in New York and a master's student in CS &amp; AI at Boston University. I build web, iOS and AI projects.</p>
+  <div class="acta"><a class="go" href="#pond">Explore projects</a><a class="ol" href="#resume">View resume</a></div>
   <ul class="pads"><li class="pad"><svg class="lotus" viewBox="0 0 40 40" aria-hidden="true"><ellipse cx="20" cy="11" rx="5" ry="10" fill="#f4ece0" transform="rotate(0 20 20)"/><ellipse cx="20" cy="11" rx="5" ry="10" fill="#fff" transform="rotate(45 20 20)"/><ellipse cx="20" cy="11" rx="5" ry="10" fill="#f4ece0" transform="rotate(90 20 20)"/><ellipse cx="20" cy="11" rx="5" ry="10" fill="#fff" transform="rotate(135 20 20)"/><ellipse cx="20" cy="11" rx="5" ry="10" fill="#f4ece0" transform="rotate(180 20 20)"/><ellipse cx="20" cy="11" rx="5" ry="10" fill="#fff" transform="rotate(225 20 20)"/><ellipse cx="20" cy="11" rx="5" ry="10" fill="#f4ece0" transform="rotate(270 20 20)"/><ellipse cx="20" cy="11" rx="5" ry="10" fill="#fff" transform="rotate(315 20 20)"/><circle cx="20" cy="20" r="4" fill="#ffd24a"/></svg><div><h3>Education</h3><p>M.S. CS &amp; AI, Boston University, May 2028<br>B.S. CS, Lehman College (CUNY), 2025</p></div></li><li class="pad"><div><h3>Coursework</h3><p>Applied Machine Learning, Cloud Computing, GPU Computing, Scalable Data Analytics</p></div></li><li class="pad"><div><h3>Languages</h3><p>Python, TypeScript, Java, Swift, C++, JavaScript, SQL, HTML/CSS, Bash</p></div></li><li class="pad"><div><h3>Frameworks</h3><p>React, Spring Boot, Next.js, SwiftUI, UIKit, Flask, REST APIs</p></div></li><li class="pad"><div><h3>Data &amp; DevOps</h3><p>PostgreSQL, Supabase, Docker, Git, GitHub Actions (CI)</p></div></li><li class="pad"><svg class="lotus" viewBox="0 0 40 40" aria-hidden="true"><ellipse cx="20" cy="11" rx="5" ry="10" fill="#f4ece0" transform="rotate(0 20 20)"/><ellipse cx="20" cy="11" rx="5" ry="10" fill="#fff" transform="rotate(45 20 20)"/><ellipse cx="20" cy="11" rx="5" ry="10" fill="#f4ece0" transform="rotate(90 20 20)"/><ellipse cx="20" cy="11" rx="5" ry="10" fill="#fff" transform="rotate(135 20 20)"/><ellipse cx="20" cy="11" rx="5" ry="10" fill="#f4ece0" transform="rotate(180 20 20)"/><ellipse cx="20" cy="11" rx="5" ry="10" fill="#fff" transform="rotate(225 20 20)"/><ellipse cx="20" cy="11" rx="5" ry="10" fill="#f4ece0" transform="rotate(270 20 20)"/><ellipse cx="20" cy="11" rx="5" ry="10" fill="#fff" transform="rotate(315 20 20)"/><circle cx="20" cy="20" r="4" fill="#ffd24a"/></svg><div><h3>AI</h3><p>Embeddings and semantic search, OpenAI API, LLM request parsing, safety guardrails</p></div></li><li class="pad"><div><h3>Testing</h3><p>pytest, JUnit, Mockito, Testcontainers</p></div></li><li class="pad"><div><h3>Certifications</h3><p>IBM Intro to Software Engineering; CodePath iOS Development</p></div></li></ul>
 </div></section>
 
@@ -225,7 +231,7 @@ footer{padding:20px max(5vw,16px);font-size:14px;background:#08141f;color:#8fb3c
     <button class="copy" id="copy">Copy my email</button>
   </div>
 </div></section>
-<footer>© 2026 Stacey Annan</footer>
+<footer>© 2026 Stacey Annan · Made with curiosity (and a few koi) in New York.</footer>
 
 <style>
 dialog{border:0;padding:0;background:transparent;max-width:min(560px,calc(100vw - 24px));width:100%;color:#0d2a23}
