@@ -160,6 +160,32 @@ nav .links a:hover{text-decoration:underline;text-decoration-thickness:3px;text-
 .about .sch p{margin:0;color:#a9c4cf;font-size:15px}
 #skills{background:var(--band);padding-top:0}
 .grps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 20px}
+.lps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(26px,4vw,56px) clamp(14px,2.6vw,36px)}
+.lp{aspect-ratio:1/.94;padding:15% 13%;width:min(100%,330px);justify-self:center}
+.lp h3{font:700 clamp(17px,1.7vw,21px)/1.15 'IBM Plex Sans',system-ui,sans-serif;color:#0d2a23;margin:0 0 10px}
+.lp .plab{font:500 12px 'IBM Plex Mono',monospace;color:#1f5a3a;margin:0 0 4px}
+.pchips{display:flex;flex-wrap:wrap;justify-content:center;gap:5px}
+.pchips span{padding:3px 8px;border-radius:4px;background:rgba(255,255,255,.55);color:#0d2a23;font:500 clamp(11.5px,1vw,13px) 'IBM Plex Mono',monospace}
+.pchips span.hot{background:#0d2a23;color:#ffd9a8}
+.lps li:nth-child(1){--y:6px;--r:200deg;--dur:7s;--d:-1s}
+.lps li:nth-child(2){--x:10px;--y:-14px;--r:120deg;--dur:8.5s;--d:-3s}
+.lps li:nth-child(3){--x:-6px;--y:18px;--r:300deg;--dur:7.6s;--d:-2s}
+.lps li:nth-child(4){--x:30%;--y:-6px;--r:40deg;--dur:9s;--d:-4s}
+.lps li:nth-child(5){--x:34%;--y:10px;--r:250deg;--dur:6.8s;--d:-2.5s}
+@media(max-width:900px){.lps{grid-template-columns:repeat(2,minmax(0,1fr))}.lps li:nth-child(n){--x:0px}}
+@media(max-width:600px){.lps{grid-template-columns:minmax(0,1fr);gap:16px}.lps li.lp:nth-child(n){width:min(340px,92%);--x:0px;--y:0px}.lps li:nth-child(odd){justify-self:start}.lps li:nth-child(even){justify-self:end}}
+.tabs{gap:clamp(8px,2vw,22px);align-items:center}
+.tabs button{position:relative;width:clamp(84px,13vw,138px);aspect-ratio:1/.92;min-height:0;padding:0;border:0;background:none;color:#0d2a23;display:grid;place-items:center;align-content:center;gap:2px;font:700 clamp(12px,1.25vw,15px)/1.15 'IBM Plex Mono',ui-monospace,monospace;text-align:center;transition:scale .25s}
+.tabs button::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:50%;background:repeating-conic-gradient(from var(--r,30deg),rgba(255,255,255,.14) 0 1deg,transparent 1deg 40deg),radial-gradient(circle at 40% 35%,#b6e6ae,#6fbb73 58%,#3d8b4e);box-shadow:0 10px 0 rgba(0,0,0,.25);-webkit-mask:radial-gradient(circle closest-side,#000 70%,transparent 71%),conic-gradient(from var(--r,30deg),transparent 0 26deg,#000 26deg);-webkit-mask-composite:source-over;mask:radial-gradient(circle closest-side,#000 70%,transparent 71%),conic-gradient(from var(--r,30deg),transparent 0 26deg,#000 26deg);mask-composite:add;opacity:.8;transition:opacity .25s,filter .25s}
+.tabs button{isolation:isolate}
+.tabs button i{display:none}
+.tabs button span{font-weight:500;font-size:12px;opacity:.75}
+.tabs button:hover{scale:1.05}
+.tabs button[aria-selected=true]{scale:1.08;color:#0d2a23;background:none;box-shadow:none}
+.tabs button[aria-selected=true]::before{opacity:1;filter:drop-shadow(0 0 14px rgba(182,230,174,.55))}
+.tabs button[aria-selected=true]::after{content:"";position:absolute;width:34%;aspect-ratio:1;right:-2%;top:-8%;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cellipse cx='20' cy='11' rx='5' ry='10' fill='%23f4ece0' transform='rotate(0 20 20)'/%3E%3Cellipse cx='20' cy='11' rx='5' ry='10' fill='%23fff' transform='rotate(45 20 20)'/%3E%3Cellipse cx='20' cy='11' rx='5' ry='10' fill='%23f4ece0' transform='rotate(90 20 20)'/%3E%3Cellipse cx='20' cy='11' rx='5' ry='10' fill='%23fff' transform='rotate(135 20 20)'/%3E%3Cellipse cx='20' cy='11' rx='5' ry='10' fill='%23f4ece0' transform='rotate(180 20 20)'/%3E%3Cellipse cx='20' cy='11' rx='5' ry='10' fill='%23fff' transform='rotate(225 20 20)'/%3E%3Cellipse cx='20' cy='11' rx='5' ry='10' fill='%23f4ece0' transform='rotate(270 20 20)'/%3E%3Cellipse cx='20' cy='11' rx='5' ry='10' fill='%23fff' transform='rotate(315 20 20)'/%3E%3Ccircle cx='20' cy='20' r='4' fill='%23ffd24a'/%3E%3C/svg%3E") center/contain no-repeat}
+.tabs button:nth-child(2){--r:130deg}.tabs button:nth-child(3){--r:250deg}.tabs button:nth-child(4){--r:330deg}
+
 .grp h3{font:600 15px 'IBM Plex Mono',monospace;color:var(--koi);letter-spacing:2px;text-transform:uppercase;margin:0 0 14px}
 @media(max-width:900px){.grps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.grps,.edu .schools{grid-template-columns:minmax(0,1fr)}}
@@ -196,7 +222,7 @@ nav .links a:hover{text-decoration:underline;text-decoration-thickness:3px;text-
 
 <section class="band dark" id="skills"><div class="in">
   <div class="sh"><p class="kick">&gt; Skills</p><h2>Tools I work with.</h2><i class="rule"></i></div>
-  <div class="grps"><div class="box grp"><span class="tab">// languages</span><h3>Languages</h3><div class="chips2"><span class="hot">Python</span><span class="hot">TypeScript</span><span class="hot">Java</span><span class="">Swift</span><span class="">JavaScript</span><span class="">SQL</span><span class="">PL/SQL</span><span class="">C++</span><span class="">HTML/CSS</span><span class="">Bash</span></div></div><div class="box grp"><span class="tab">// frameworks</span><h3>Frameworks</h3><div class="chips2"><span class="hot">React</span><span class="hot">Spring Boot</span><span class="hot">SwiftUI</span><span class="">Next.js</span><span class="">Flask</span><span class="">UIKit</span><span class="">REST APIs</span></div></div><div class="box grp"><span class="tab">// ai</span><h3>AI</h3><div class="chips2"><span class="hot">Embeddings</span><span class="hot">Semantic search</span><span class="hot">On-device AI</span><span class="">OpenAI API</span><span class="">AI fact-checking</span><span class="">Safety guardrails</span></div></div><div class="box grp"><span class="tab">// dataDevOps</span><h3>Data &amp; DevOps</h3><div class="chips2"><span class="hot">PostgreSQL</span><span class="hot">Docker</span><span class="hot">AWS EC2</span><span class="">Oracle</span><span class="">Supabase</span><span class="">Git</span><span class="">GitHub Actions</span></div></div><div class="box grp"><span class="tab">// testing</span><h3>Testing</h3><div class="chips2"><span class="hot">pytest</span><span class="hot">JUnit</span><span class="hot">Swift Testing</span><span class="">Mockito</span><span class="">Testcontainers</span><span class="">CI</span></div></div></div>
+  <ul class="lps"><li class="pad lp"><div><p class="plab">// languages</p><h3>Languages</h3><div class="pchips"><span class="hot">Python</span><span class="hot">TypeScript</span><span class="hot">Java</span><span class="">Swift</span><span class="">JavaScript</span><span class="">SQL</span><span class="">PL/SQL</span><span class="">C++</span><span class="">HTML/CSS</span><span class="">Bash</span></div></div></li><li class="pad lp"><div><p class="plab">// frameworks</p><h3>Frameworks</h3><div class="pchips"><span class="hot">React</span><span class="hot">Spring Boot</span><span class="hot">SwiftUI</span><span class="">Next.js</span><span class="">Flask</span><span class="">UIKit</span><span class="">REST APIs</span></div></div></li><li class="pad lp"><div><p class="plab">// ai</p><h3>AI</h3><div class="pchips"><span class="hot">Embeddings</span><span class="hot">Semantic search</span><span class="hot">On-device AI</span><span class="">OpenAI API</span><span class="">AI fact-checking</span><span class="">Safety guardrails</span></div></div></li><li class="pad lp"><div><p class="plab">// dataDevOps</p><h3>Data &amp; DevOps</h3><div class="pchips"><span class="hot">PostgreSQL</span><span class="hot">Docker</span><span class="hot">AWS EC2</span><span class="">Oracle</span><span class="">Supabase</span><span class="">Git</span><span class="">GitHub Actions</span></div></div></li><li class="pad lp"><div><p class="plab">// testing</p><h3>Testing</h3><div class="pchips"><span class="hot">pytest</span><span class="hot">JUnit</span><span class="hot">Swift Testing</span><span class="">Mockito</span><span class="">Testcontainers</span><span class="">CI</span></div></div></li></ul>
 </div></section>
 
 <style>
