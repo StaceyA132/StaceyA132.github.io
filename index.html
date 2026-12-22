@@ -14,7 +14,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230f2d44'/%3E%3Cpath d='M14 34c6-12 22-16 32-8l8-6-2 10 2 10-8-6c-10 8-26 4-32-0z' fill='%23fbf7ef'/%3E%3Ccircle cx='30' cy='30' r='5' fill='%23e8432e'/%3E%3Ccircle cx='22' cy='35' r='3' fill='%23e8432e'/%3E%3C/svg%3E">
 <meta name="claude:search" content="An interactive developer portfolio built as a koi pond. Koi swim in a moonlit pond behind the projects, which are grouped into AI, Web apps, Systems & testing and iOS tabs with browsable cards linking to each GitHub repo. The page opens on the owner's name centered over gentle ripples; scrolling down reveals the full-screen pond, with a splash when a fish is tapped. An All projects list opens every project. Also has lily-pad skill cards, a resume section, a moonlit night pond with fireflies, an about section, a stepping-stone journey timeline, a quick-questions chat, a resume link and contact links. Calm mint and jade style.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&family=IBM+Plex+Sans:wght@600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#9fd6bf,#0b1f1a);--ink:light-dark(#0d2a23,#dff5ea);--band:#0b1c2e;--night:#0f2d44;--mint:#9fe8c8;--koi:#ff7a2e;--paper:#fbfffd;--water:#1f7a66;--disp:Fredoka,'Arial Rounded MT Bold',system-ui,sans-serif}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -22,16 +22,16 @@
 html{scroll-padding-top:72px;scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:var(--disp);font-weight:700;line-height:1.05;margin:0}
-h2{font-size:clamp(32px,4.6vw,52px);margin-bottom:28px;font-family:'IBM Plex Sans',system-ui,sans-serif;font-weight:700;letter-spacing:-.5px}
-.kick,.about .kick{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:15px;color:var(--koi);margin:0 0 10px}
+h2{font-size:clamp(32px,4.6vw,52px);margin-bottom:28px;font-family:'Fredoka',system-ui,sans-serif;font-weight:700;letter-spacing:-.5px}
+.kick,.about .kick{font-family:'Nunito',system-ui,sans-serif;font-size:15px;color:var(--koi);margin:0 0 10px}
 .sh h2{margin-bottom:14px}.sh .rule{display:block;width:84px;height:3px;border-radius:2px;background:linear-gradient(90deg,var(--koi),transparent);margin-bottom:clamp(28px,4vw,44px)}
-.tab{position:absolute;top:-11px;left:20px;padding:0 8px;background:var(--band);font:500 13px 'IBM Plex Mono',ui-monospace,monospace;color:#8fb3c4;display:inline-flex;align-items:center;gap:6px}
+.tab{position:absolute;top:-11px;left:20px;padding:0 8px;background:var(--band);font:500 13px 'Nunito',system-ui,sans-serif;color:#8fb3c4;display:inline-flex;align-items:center;gap:6px}
 .tab::before{content:"";width:11px;height:11px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#b6e6ae,#3d8b4e);-webkit-mask:conic-gradient(from 200deg,transparent 0 40deg,#000 40deg);mask:conic-gradient(from 200deg,transparent 0 40deg,#000 40deg)}
 .box{position:relative;border:1px solid rgba(159,232,200,.22);border-radius:12px;background:rgba(15,33,51,.6);padding:28px clamp(18px,3vw,32px) 26px}
-.lab{font:500 13px 'IBM Plex Mono',ui-monospace,monospace;color:#8fb3c4;letter-spacing:1px;margin:22px 0 10px}
+.lab{font:500 13px 'Nunito',system-ui,sans-serif;color:#8fb3c4;letter-spacing:1px;margin:22px 0 10px}
 .chips2{display:flex;flex-wrap:wrap;gap:8px}
 .chips2.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
-.chips2 span{padding:7px 12px;border:1px solid rgba(159,232,200,.3);border-radius:4px;background:rgba(159,232,200,.06);font:500 14px 'IBM Plex Mono',ui-monospace,monospace;color:#cfeee2}
+.chips2 span{padding:7px 12px;border:1px solid rgba(159,232,200,.3);border-radius:4px;background:rgba(159,232,200,.06);font:500 14px 'Nunito',system-ui,sans-serif;color:#cfeee2}
 .chips2 span.hot{border-color:rgba(255,122,46,.7);color:#ffb37a;background:rgba(255,122,46,.08);box-shadow:0 0 12px rgba(255,122,46,.18)}
 @media(max-width:600px){.chips2.two{grid-template-columns:minmax(0,1fr)}}
 a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
@@ -86,26 +86,26 @@ nav .links a:hover{text-decoration:underline;text-decoration-thickness:3px;text-
 .pj>*{pointer-events:auto}
 .pj h2{color:#fff;text-shadow:0 2px 14px rgba(0,20,30,.6)}
 .tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px}
-.tabs button{min-height:46px;padding:0 16px 0 12px;border-radius:6px;border:1px solid rgba(159,232,200,.4);background:rgba(8,22,36,.85);color:#e6fff4;font:500 15px 'IBM Plex Mono',ui-monospace,monospace;display:inline-flex;align-items:center;gap:10px}
+.tabs button{min-height:46px;padding:0 16px 0 12px;border-radius:6px;border:1px solid rgba(159,232,200,.4);background:rgba(8,22,36,.85);color:#e6fff4;font:500 15px 'Nunito',system-ui,sans-serif;display:inline-flex;align-items:center;gap:10px}
 .tabs button i{width:14px;height:14px;border-radius:50%;border:2px solid currentColor}
 .tabs button span{opacity:.75;font-weight:700}
 .tabs button[aria-selected=true]{border-color:var(--koi);color:#ffb37a;background:rgba(40,22,10,.85);box-shadow:0 0 14px rgba(255,122,46,.25)}
 .pcards{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 18px;scrollbar-width:thin}
 .card2{flex:0 0 calc(50% - 9px);scroll-snap-align:start;background:#0e1f30;color:#dbeee6;border:1px solid rgba(159,232,200,.22);border-radius:10px;display:flex;flex-direction:column;box-shadow:0 14px 30px rgba(0,0,0,.35);overflow:hidden}
-.card2 .fn{padding:10px 18px;border-bottom:1px solid rgba(159,232,200,.18);background:rgba(159,232,200,.05);font:500 13px 'IBM Plex Mono',monospace;color:#8fb3c4}
+.card2 .fn{padding:10px 18px;border-bottom:1px solid rgba(159,232,200,.18);background:rgba(159,232,200,.05);font:500 13px 'Nunito',system-ui,sans-serif;color:#8fb3c4}
 .card2 .cb{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1}
 @media(max-width:760px){.card2{flex-basis:88%}}
-.card2 .cat{font:500 13px 'IBM Plex Mono',monospace;color:#8fb3c4;margin:0 0 12px}
-.card2 h3{font:700 clamp(20px,2.2vw,24px)/1.2 'IBM Plex Sans',system-ui,sans-serif;color:#fff;margin:0 0 6px}
+.card2 .cat{font:500 13px 'Nunito',system-ui,sans-serif;color:#8fb3c4;margin:0 0 12px}
+.card2 h3{font:700 clamp(20px,2.2vw,24px)/1.2 'Fredoka',system-ui,sans-serif;color:#fff;margin:0 0 6px}
 .card2 .bl{list-style:none;margin:16px 0 18px;padding:0;display:grid;gap:8px}
 .card2 .bl li{position:relative;padding-left:16px;font-size:15px;line-height:1.5;color:#b9d2dc}
 .card2 .bl li::before{content:"";position:absolute;left:2px;top:9px;width:5px;height:5px;border-radius:50%;background:var(--koi)}
 .card2 .ch{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
-.card2 .ch span{padding:3px 9px;border:1px solid rgba(159,232,200,.35);border-radius:4px;background:rgba(159,232,200,.06);font:500 13px 'IBM Plex Mono',monospace;color:#9fe8c8}
+.card2 .ch span{padding:3px 9px;border:1px solid rgba(159,232,200,.35);border-radius:4px;background:rgba(159,232,200,.06);font:500 13px 'Nunito',system-ui,sans-serif;color:#9fe8c8}
 .card2 ul{list-style:none;margin:0 0 16px;padding:0;display:grid;gap:6px}
 .card2 ul a{display:flex;justify-content:space-between;gap:10px;padding:8px 12px;border:1px solid rgba(159,232,200,.3);border-radius:6px;text-decoration:none;color:#e6fff4;font-weight:700;font-size:14.5px}
 .card2 ul a:hover{border-color:var(--koi)}
-.card2 .vc{margin-top:auto;align-self:flex-start;min-height:42px;display:inline-flex;align-items:center;padding:0 16px;border-radius:6px;border:1px solid var(--koi);color:#ffb37a;font:600 14px 'IBM Plex Mono',monospace;text-decoration:none}
+.card2 .vc{margin-top:auto;align-self:flex-start;min-height:42px;display:inline-flex;align-items:center;padding:0 16px;border-radius:6px;border:1px solid var(--koi);color:#ffb37a;font:600 14px 'Nunito',system-ui,sans-serif;text-decoration:none}
 .card2 .vc:hover{background:rgba(255,122,46,.12)}
 .nav2{display:flex;align-items:center;gap:14px;margin-top:6px;color:#e6fff4;font-weight:700}
 .nav2 button{width:48px;height:48px;border-radius:50%;border:2px solid rgba(255,255,255,.55);background:rgba(8,26,40,.7);color:#fff;font-size:20px}
@@ -139,7 +139,7 @@ nav .links a:hover{text-decoration:underline;text-decoration-thickness:3px;text-
   <div class="pond" id="pondbox">
     <canvas id="cv" aria-hidden="true"></canvas>
     <div class="pj">
-      <div class="sh"><p class="kick">&gt; Projects</p><h2>Things I've built.</h2><i class="rule"></i></div>
+      <div class="sh"><p class="kick">Projects</p><h2>Things I've built.</h2><i class="rule"></i></div>
       <div class="tabs" aria-label="Project types" id="tabs"></div>
       <p class="tap">Tap a lily pad to see the projects.</p>
     </div>
@@ -158,18 +158,18 @@ nav .links a:hover{text-decoration:underline;text-decoration-thickness:3px;text-
 .about .lead{font-size:clamp(17px,1.7vw,20px);max-width:62ch;margin:0 0 40px;color:#dbeee6}
 .edu .schools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
 .sch{display:flex;gap:16px;align-items:flex-start}
-.badge{flex:none;width:58px;height:58px;border-radius:10px;display:grid;place-items:center;font:700 18px 'IBM Plex Mono',monospace;color:#0d2a23;background:radial-gradient(circle at 35% 30%,#b6e6ae,#5aa86a 70%,#3d8b4e)}
-.about .sch .dt{font:500 13px 'IBM Plex Mono',monospace;color:var(--koi);letter-spacing:2px;margin:0 0 4px}
-.sch h3{font:700 clamp(19px,2vw,23px)/1.2 'IBM Plex Sans',system-ui,sans-serif;color:#fff;margin:0 0 2px}
+.badge{flex:none;width:58px;height:58px;border-radius:10px;display:grid;place-items:center;font:700 18px 'Nunito',system-ui,sans-serif;color:#0d2a23;background:radial-gradient(circle at 35% 30%,#b6e6ae,#5aa86a 70%,#3d8b4e)}
+.about .sch .dt{font:500 13px 'Nunito',system-ui,sans-serif;color:var(--koi);letter-spacing:2px;margin:0 0 4px}
+.sch h3{font:700 clamp(19px,2vw,23px)/1.2 'Fredoka',system-ui,sans-serif;color:#fff;margin:0 0 2px}
 .about .sch p{margin:0;color:#a9c4cf;font-size:15px}
 #skills{background:var(--band);padding-top:0}
 .grps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 20px}
 .lps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(26px,4vw,56px) clamp(14px,2.6vw,36px)}
 .lp{aspect-ratio:1/.94;padding:15% 13%;width:min(100%,330px);justify-self:center}
-.lp h3{font:700 clamp(17px,1.7vw,21px)/1.15 'IBM Plex Sans',system-ui,sans-serif;color:#0d2a23;margin:0 0 10px}
-.lp .plab{font:500 12px 'IBM Plex Mono',monospace;color:#1f5a3a;margin:0 0 4px}
+.lp h3{font:700 clamp(17px,1.7vw,21px)/1.15 'Fredoka',system-ui,sans-serif;color:#0d2a23;margin:0 0 10px}
+.lp .plab{font:500 12px 'Nunito',system-ui,sans-serif;color:#1f5a3a;margin:0 0 4px}
 .pchips{display:flex;flex-wrap:wrap;justify-content:center;gap:5px}
-.pchips span{padding:3px 8px;border-radius:4px;background:rgba(255,255,255,.55);color:#0d2a23;font:500 clamp(11.5px,1vw,13px) 'IBM Plex Mono',monospace}
+.pchips span{padding:3px 8px;border-radius:4px;background:rgba(255,255,255,.55);color:#0d2a23;font:500 clamp(11.5px,1vw,13px) 'Nunito',system-ui,sans-serif}
 .pchips span.hot{background:#0d2a23;color:#ffd9a8}
 .lps li:nth-child(1){--y:6px;--r:200deg;--dur:7s;--d:-1s}
 .lps li:nth-child(2){--x:10px;--y:-14px;--r:120deg;--dur:8.5s;--d:-3s}
@@ -179,7 +179,7 @@ nav .links a:hover{text-decoration:underline;text-decoration-thickness:3px;text-
 @media(max-width:900px){.lps{grid-template-columns:repeat(2,minmax(0,1fr))}.lps li:nth-child(n){--x:0px}}
 @media(max-width:600px){.lps{grid-template-columns:minmax(0,1fr);gap:16px}.lps li.lp:nth-child(n){width:min(340px,92%);--x:0px;--y:0px}.lps li:nth-child(odd){justify-self:start}.lps li:nth-child(even){justify-self:end}}
 .tabs{gap:clamp(8px,2vw,22px);align-items:center}
-.tabs button{position:relative;width:clamp(130px,18vw,225px);aspect-ratio:1/.92;min-height:0;padding:0;border:0;background:none;color:#0d2a23;display:grid;place-items:center;align-content:center;gap:2px;font:700 clamp(15px,1.7vw,21px)/1.15 'IBM Plex Mono',ui-monospace,monospace;text-align:center;transition:scale .25s}
+.tabs button{position:relative;width:clamp(130px,18vw,225px);aspect-ratio:1/.92;min-height:0;padding:0;border:0;background:none;color:#0d2a23;display:grid;place-items:center;align-content:center;gap:2px;font:700 clamp(15px,1.7vw,21px)/1.15 'Nunito',system-ui,sans-serif;text-align:center;transition:scale .25s}
 .tabs button::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:50%;background:repeating-conic-gradient(from var(--r,30deg),rgba(255,255,255,.14) 0 1deg,transparent 1deg 40deg),radial-gradient(circle at 40% 35%,#b6e6ae,#6fbb73 58%,#3d8b4e);box-shadow:0 10px 0 rgba(0,0,0,.25);-webkit-mask:radial-gradient(circle closest-side,#000 70%,transparent 71%),conic-gradient(from var(--r,30deg),transparent 0 26deg,#000 26deg);-webkit-mask-composite:source-over;mask:radial-gradient(circle closest-side,#000 70%,transparent 71%),conic-gradient(from var(--r,30deg),transparent 0 26deg,#000 26deg);mask-composite:add;opacity:.8;transition:opacity .25s,filter .25s}
 .tabs button{isolation:isolate}
 .tabs button i{display:none}
@@ -188,15 +188,15 @@ nav .links a:hover{text-decoration:underline;text-decoration-thickness:3px;text-
 .tabs{justify-content:center;flex-wrap:nowrap;gap:clamp(6px,2vw,28px);margin:clamp(20px,4vw,50px) 0 10px}
 .tabs button:nth-child(odd){translate:0 -14px}.tabs button:nth-child(even){translate:0 18px}
 .tabs button{padding:0 clamp(12px,2.4vw,34px);pointer-events:auto}
-.tap{text-align:center;color:#9fc4b4;font:500 14px 'IBM Plex Mono',monospace;margin:26px 0 0}
+.tap{text-align:center;color:#9fc4b4;font:500 14px 'Nunito',system-ui,sans-serif;margin:26px 0 0}
 @media(max-width:760px){.tabs{display:grid;grid-template-columns:1fr 1fr;justify-items:center;gap:6px 8px}.tabs button{width:min(42vw,175px)}}
 #pdlg{width:min(1000px,94vw);max-width:none;max-height:90vh;padding:0;border:1px solid rgba(159,232,200,.3);border-radius:16px;background:#0a1826;color:#e6fff4;box-shadow:0 30px 80px rgba(0,0,0,.6);overflow:auto}
 #pdlg::backdrop{background:rgba(3,10,18,.72);backdrop-filter:blur(3px)}
 #pdlg[open]{animation:pdpop .3s ease-out}
 @keyframes pdpop{from{opacity:0;transform:scale(.9)}}
 .pdh{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:20px 22px 14px}
-.pdk{margin:0 0 4px;font:500 13px 'IBM Plex Mono',monospace;color:#ff9a5c}
-.pdh h3{margin:0;font:700 clamp(22px,3vw,30px)/1.15 'IBM Plex Sans',system-ui,sans-serif;color:#fff}
+.pdk{margin:0 0 4px;font:500 13px 'Nunito',system-ui,sans-serif;color:#ff9a5c}
+.pdh h3{margin:0;font:700 clamp(22px,3vw,30px)/1.15 'Fredoka',system-ui,sans-serif;color:#fff}
 #pd-x{width:44px;height:44px;flex:none;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:transparent;color:#fff;font-size:18px}
 #pd-x:hover{background:rgba(255,255,255,.1)}
 #pdlg .pcards{padding:4px 22px 18px;scroll-padding:0 22px}
@@ -207,7 +207,7 @@ nav .links a:hover{text-decoration:underline;text-decoration-thickness:3px;text-
 .tabs button:hover::after,.tabs button:focus-visible::after{content:"";position:absolute;width:34%;aspect-ratio:1;right:-2%;top:-8%;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cellipse cx='20' cy='11' rx='5' ry='10' fill='%23f4ece0' transform='rotate(0 20 20)'/%3E%3Cellipse cx='20' cy='11' rx='5' ry='10' fill='%23fff' transform='rotate(45 20 20)'/%3E%3Cellipse cx='20' cy='11' rx='5' ry='10' fill='%23f4ece0' transform='rotate(90 20 20)'/%3E%3Cellipse cx='20' cy='11' rx='5' ry='10' fill='%23fff' transform='rotate(135 20 20)'/%3E%3Cellipse cx='20' cy='11' rx='5' ry='10' fill='%23f4ece0' transform='rotate(180 20 20)'/%3E%3Cellipse cx='20' cy='11' rx='5' ry='10' fill='%23fff' transform='rotate(225 20 20)'/%3E%3Cellipse cx='20' cy='11' rx='5' ry='10' fill='%23f4ece0' transform='rotate(270 20 20)'/%3E%3Cellipse cx='20' cy='11' rx='5' ry='10' fill='%23fff' transform='rotate(315 20 20)'/%3E%3Ccircle cx='20' cy='20' r='4' fill='%23ffd24a'/%3E%3C/svg%3E") center/contain no-repeat}
 .tabs button:nth-child(2){--r:130deg}.tabs button:nth-child(3){--r:250deg}.tabs button:nth-child(4){--r:330deg}
 
-.grp h3{font:600 15px 'IBM Plex Mono',monospace;color:var(--koi);letter-spacing:2px;text-transform:uppercase;margin:0 0 14px}
+.grp h3{font:600 15px 'Nunito',system-ui,sans-serif;color:var(--koi);letter-spacing:2px;text-transform:uppercase;margin:0 0 14px}
 @media(max-width:900px){.grps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.grps,.edu .schools{grid-template-columns:minmax(0,1fr)}}
 
@@ -227,23 +227,23 @@ nav .links a:hover{text-decoration:underline;text-decoration-thickness:3px;text-
 @media(max-width:480px){.pad{padding:15% 12%}.pad p{font-size:12.5px}.pad h3{font-size:16px}}
 </style>
 <section class="band dark about" id="about"><div class="in">
-  <div class="sh"><p class="kick">&gt; About me</p><h2>A little about me.</h2><i class="rule"></i></div>
+  <div class="sh"><p class="kick">About me</p><h2>A little about me.</h2><i class="rule"></i></div>
   <p class="lead">I'm a developer based in New York, currently earning my master's in Computer Science and AI at Boston University. I love building things end to end, from web and iOS apps to AI tools. I'm currently looking for full-time developer roles.</p>
-  <article class="box edu"><span class="tab">// education</span>
+  <article class="box edu"><span class="tab">Education</span>
     <div class="schools">
-      <div class="sch"><div class="badge">BU</div><div><p class="dt">// Expected May 2028</p><h3>Boston University</h3><p>Master of Science in Computer Science &amp; AI</p></div></div>
-      <div class="sch"><div class="badge">LC</div><div><p class="dt">// January 2025</p><h3>Lehman College (CUNY)</h3><p>Bachelor of Science in Computer Science</p></div></div>
+      <div class="sch"><div class="badge">BU</div><div><p class="dt">Expected May 2028</p><h3>Boston University</h3><p>Master of Science in Computer Science &amp; AI</p></div></div>
+      <div class="sch"><div class="badge">LC</div><div><p class="dt">January 2025</p><h3>Lehman College (CUNY)</h3><p>Bachelor of Science in Computer Science</p></div></div>
     </div>
-    <p class="lab">// COURSEWORK</p>
+    <p class="lab">Coursework</p>
     <div class="chips2 two"><span class="">Applied Machine Learning</span><span class="">Cloud Computing</span><span class="">GPU Computing for Data &amp; Cloud</span><span class="">Scalable Data Analytics Systems</span></div>
-    <p class="lab">// CERTIFICATIONS</p>
+    <p class="lab">Certifications</p>
     <div class="chips2"><span class="hot">IBM Introduction to Software Engineering</span><span class="hot">CodePath iOS Development</span></div>
   </article>
 </div></section>
 
 <section class="band dark" id="skills"><div class="in">
-  <div class="sh"><p class="kick">&gt; Skills</p><h2>Tools I work with.</h2><i class="rule"></i></div>
-  <ul class="lps"><li class="pad lp"><div><p class="plab">// languages</p><h3>Languages</h3><div class="pchips"><span class="hot">Python</span><span class="hot">TypeScript</span><span class="hot">Java</span><span class="">Swift</span><span class="">JavaScript</span><span class="">SQL</span><span class="">PL/SQL</span><span class="">C++</span><span class="">HTML/CSS</span><span class="">Bash</span></div></div></li><li class="pad lp"><div><p class="plab">// frameworks</p><h3>Frameworks</h3><div class="pchips"><span class="hot">React</span><span class="hot">Spring Boot</span><span class="hot">SwiftUI</span><span class="">Next.js</span><span class="">Flask</span><span class="">UIKit</span><span class="">REST APIs</span></div></div></li><li class="pad lp"><div><p class="plab">// ai</p><h3>AI</h3><div class="pchips"><span class="hot">Embeddings</span><span class="hot">Semantic search</span><span class="hot">On-device AI</span><span class="">OpenAI API</span><span class="">AI fact-checking</span><span class="">Safety guardrails</span></div></div></li><li class="pad lp"><div><p class="plab">// dataDevOps</p><h3>Data &amp; DevOps</h3><div class="pchips"><span class="hot">PostgreSQL</span><span class="hot">Docker</span><span class="hot">AWS EC2</span><span class="">Oracle</span><span class="">Supabase</span><span class="">Git</span><span class="">GitHub Actions</span></div></div></li><li class="pad lp"><div><p class="plab">// testing</p><h3>Testing</h3><div class="pchips"><span class="hot">pytest</span><span class="hot">JUnit</span><span class="hot">Swift Testing</span><span class="">Mockito</span><span class="">Testcontainers</span><span class="">CI</span></div></div></li></ul>
+  <div class="sh"><p class="kick">Skills</p><h2>Tools I work with.</h2><i class="rule"></i></div>
+  <ul class="lps"><li class="pad lp"><div><h3>Languages</h3><div class="pchips"><span class="hot">Python</span><span class="hot">TypeScript</span><span class="hot">Java</span><span class="">Swift</span><span class="">JavaScript</span><span class="">SQL</span><span class="">PL/SQL</span><span class="">C++</span><span class="">HTML/CSS</span><span class="">Bash</span></div></div></li><li class="pad lp"><div><h3>Frameworks</h3><div class="pchips"><span class="hot">React</span><span class="hot">Spring Boot</span><span class="hot">SwiftUI</span><span class="">Next.js</span><span class="">Flask</span><span class="">UIKit</span><span class="">REST APIs</span></div></div></li><li class="pad lp"><div><h3>AI</h3><div class="pchips"><span class="hot">Embeddings</span><span class="hot">Semantic search</span><span class="hot">On-device AI</span><span class="">OpenAI API</span><span class="">AI fact-checking</span><span class="">Safety guardrails</span></div></div></li><li class="pad lp"><div><h3>Data &amp; DevOps</h3><div class="pchips"><span class="hot">PostgreSQL</span><span class="hot">Docker</span><span class="hot">AWS EC2</span><span class="">Oracle</span><span class="">Supabase</span><span class="">Git</span><span class="">GitHub Actions</span></div></div></li><li class="pad lp"><div><h3>Testing</h3><div class="pchips"><span class="hot">pytest</span><span class="hot">JUnit</span><span class="hot">Swift Testing</span><span class="">Mockito</span><span class="">Testcontainers</span><span class="">CI</span></div></div></li></ul>
 </div></section>
 
 <style>
@@ -263,7 +263,7 @@ nav .links a:hover{text-decoration:underline;text-decoration-thickness:3px;text-
 .conf{position:fixed;width:10px;height:10px;border-radius:50%;pointer-events:none;z-index:60}
 </style>
 <section class="band water" id="journey"><div class="in">
-  <div class="sh"><p class="kick">&gt; Journey</p><h2>Stepping stones.</h2><i class="rule"></i></div>
+  <div class="sh"><p class="kick">Journey</p><h2>Stepping stones.</h2><i class="rule"></i></div>
   <ol class="stones">
     <li><div class="st">21</div><b>IT Help Desk Assistant</b><span>Lehman College, 2021 to 2023</span></li>
     <li><div class="st">24</div><b>iOS development</b><span>CodePath program, then research assistant building iOS apps at Lehman</span></li>
@@ -282,10 +282,10 @@ nav .links a:hover{text-decoration:underline;text-decoration-thickness:3px;text-
 .cards{display:grid;gap:18px}
 .cards a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 20px;min-height:60px;background:#0e1f30;color:#e6fff4;border:1px solid rgba(159,232,200,.25);border-radius:10px;text-decoration:none;transition:border-color .15s,box-shadow .15s}
 .cards a:hover{border-color:var(--koi);box-shadow:0 0 16px rgba(255,122,46,.2)}
-.cards strong{font:700 20px 'IBM Plex Sans',system-ui,sans-serif}
-.cards a span{font:500 14px 'IBM Plex Mono',monospace;color:#9fe8c8}
+.cards strong{font:700 20px 'Fredoka',system-ui,sans-serif}
+.cards a span{font:500 14px 'Nunito',system-ui,sans-serif;color:#9fe8c8}
 .cards span{overflow-wrap:anywhere;text-align:right}
-.copy{justify-self:start;min-height:44px;padding:0 18px;border-radius:6px;border:1px solid var(--koi);background:transparent;color:#ffb37a;font:600 14px 'IBM Plex Mono',monospace}
+.copy{justify-self:start;min-height:44px;padding:0 18px;border-radius:6px;border:1px solid var(--koi);background:transparent;color:#ffb37a;font:600 14px 'Nunito',system-ui,sans-serif}
 footer{padding:20px max(5vw,16px);font-size:14px;background:#08141f;color:#8fb3c4}
 @media(max-width:760px){.contact{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -294,7 +294,7 @@ footer{padding:20px max(5vw,16px);font-size:14px;background:#08141f;color:#8fb3c
 .rbox h2{color:#fff;margin-bottom:14px}
 .rbox p{color:#a9c4cf;font-size:17px;margin:0 auto 26px;max-width:46ch}
 .rbox .kick{letter-spacing:4px;text-transform:uppercase;font-size:13px}
-.rbox .go{min-height:50px;display:inline-flex;align-items:center;padding:0 28px;border-radius:6px;background:var(--koi);color:#fff;font:600 15px 'IBM Plex Mono',monospace;letter-spacing:1px;text-decoration:none;box-shadow:0 0 22px rgba(255,122,46,.35)}
+.rbox .go{min-height:50px;display:inline-flex;align-items:center;padding:0 28px;border-radius:6px;background:var(--koi);color:#fff;font:600 15px 'Nunito',system-ui,sans-serif;letter-spacing:1px;text-decoration:none;box-shadow:0 0 22px rgba(255,122,46,.35)}
 .rbox small{display:block;margin-top:14px;color:#8fb3c4;font-size:14px}
 #resume{background:var(--band);color:#e6fff4}
 .rs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:32px 64px;align-items:center}
@@ -314,7 +314,7 @@ footer{padding:20px max(5vw,16px);font-size:14px;background:#08141f;color:#8fb3c
 @media(max-width:760px){.rs{grid-template-columns:minmax(0,1fr)}.sheet{width:200px;rotate:3deg}}
 </style>
 <section class="band" id="resume"><div class="in">
-  <div class="box rbox"><span class="tab">/* resume */</span>
+  <div class="box rbox">
     <p class="kick">Resume</p>
     <h2>Need the full story?</h2>
     <p>View my latest resume for the details on my projects, skills and education.</p>
@@ -324,7 +324,7 @@ footer{padding:20px max(5vw,16px);font-size:14px;background:#08141f;color:#8fb3c
 </div></section>
 
 <section class="band" id="contact" style="background:linear-gradient(180deg,var(--band) 0%,#08141f 100%);color:#e6fff4;padding-bottom:clamp(84px,9vw,140px)"><div class="in contact">
-  <div><p class="kick">&gt; Contact</p><h2>Say hi.</h2><p>Want to talk about a project, swap ideas, or just say hi? Here's where to find me.</p></div>
+  <div><p class="kick">Contact</p><h2>Say hi.</h2><p>Want to talk about a project, swap ideas, or just say hi? Here's where to find me.</p></div>
   <div class="cards">
     <a href="https://github.com/StaceyA132"><strong>GitHub</strong><span>StaceyA132 →</span></a>
     <a href="https://linkedin.com/in/stacey-annan"><strong>LinkedIn</strong><span>in/stacey-annan →</span></a>
@@ -541,12 +541,12 @@ $('copy').addEventListener('click',async e=>{const b=e.currentTarget;try{await n
  const EXT={Swift:'swift',Python:'py',Java:'java',TypeScript:'ts',JavaScript:'js',React:'jsx'};
  const fname=p=>(p.n.toLowerCase().replace(/[^a-z0-9]+/g,'_').replace(/^_|_$/g,''))+'.'+(EXT[p.s.find(x=>EXT[x])]||'md');
  const bul=d=>d.split(/(?<=\.)\s+(?=[A-Z])/).map(x=>`<li>${esc(x)}</li>`).join('');
- const draw=()=>{const L=list();cd.innerHTML=L.map(p=>`<article class="card2"><div class="fn">${fname(p)}</div><div class="cb"><h3>${esc(p.full||p.n)}</h3><p class="cat">// ${[p.l,...(p.also||[])].map(x=>LINES[x]).join(' · ')}</p><div class="ch">${p.s.map(x=>`<span>${esc(x)}</span>`).join('')}</div><ul class="bl">${bul(p.d)}</ul><a class="vc" href="${p.u}">$ git clone →</a></div></article>`).join('');idx=0;cd.scrollLeft=0;count()};
+ const draw=()=>{const L=list();cd.innerHTML=L.map(p=>`<article class="card2"><div class="cb"><h3>${esc(p.full||p.n)}</h3><p class="cat">${[p.l,...(p.also||[])].map(x=>LINES[x]).join(' · ')}</p><div class="ch">${p.s.map(x=>`<span>${esc(x)}</span>`).join('')}</div><ul class="bl">${bul(p.d)}</ul><a class="vc" href="${p.u}">GitHub →</a></div></article>`).join('');idx=0;cd.scrollLeft=0;count()};
  const count=()=>{const L=list();$('pc').textContent=`${idx+1} of ${L.length}`};
  const go=d=>{const L=list();idx=Math.max(0,Math.min(L.length-1,idx+d));const c=cd.children[idx];if(c)cd.scrollTo({left:c.offsetLeft-cd.offsetLeft,behavior:reduce?'auto':'smooth'});count()};
  cd.addEventListener('scroll',()=>{const w=cd.children[0]?.offsetWidth+18||1;idx=Math.round(cd.scrollLeft/w);count()},{passive:true});
  const pd=$('pdlg');
- tb.addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(!b)return;tab=b.dataset.t;const n=list().length;$('pd-k').textContent=`> ${n} project${n>1?'s':''}`;$('pd-t').textContent=LINES[tab];draw();pd.showModal();pd.scrollTop=0;cd.focus({preventScroll:true})});
+ tb.addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(!b)return;tab=b.dataset.t;const n=list().length;$('pd-k').textContent=`${n} project${n>1?'s':''}`;$('pd-t').textContent=LINES[tab];draw();pd.showModal();pd.scrollTop=0;cd.focus({preventScroll:true})});
  $('pd-x').addEventListener('click',()=>pd.close());pd.addEventListener('click',e=>{if(e.target===pd)pd.close()});
  $('pv').addEventListener('click',()=>go(-1));$('nx').addEventListener('click',()=>go(1));
  cd.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){go(1);e.preventDefault()}if(e.key==='ArrowLeft'){go(-1);e.preventDefault()}});
