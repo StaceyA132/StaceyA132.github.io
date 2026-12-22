@@ -179,7 +179,7 @@ nav .links a:hover{text-decoration:underline;text-decoration-thickness:3px;text-
 @media(max-width:900px){.lps{grid-template-columns:repeat(2,minmax(0,1fr))}.lps li:nth-child(n){--x:0px}}
 @media(max-width:600px){.lps{grid-template-columns:minmax(0,1fr);gap:16px}.lps li.lp:nth-child(n){width:min(340px,92%);--x:0px;--y:0px}.lps li:nth-child(odd){justify-self:start}.lps li:nth-child(even){justify-self:end}}
 .tabs{gap:clamp(8px,2vw,22px);align-items:center}
-.tabs button{position:relative;width:clamp(130px,18vw,225px);aspect-ratio:1/.92;min-height:0;padding:0;border:0;background:none;color:#0d2a23;display:grid;place-items:center;align-content:center;gap:2px;font:700 clamp(15px,1.7vw,21px)/1.15 'Nunito',system-ui,sans-serif;text-align:center;transition:scale .25s}
+.tabs button{position:relative;width:clamp(150px,20vw,250px);aspect-ratio:1/.92;min-height:0;padding:0;border:0;background:none;color:#0d2a23;display:grid;place-items:center;align-content:center;gap:2px;font:700 clamp(15px,1.7vw,21px)/1.15 'Nunito',system-ui,sans-serif;text-align:center;transition:scale .25s}
 .tabs button::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:50%;background:repeating-conic-gradient(from var(--r,30deg),rgba(255,255,255,.14) 0 1deg,transparent 1deg 40deg),radial-gradient(circle at 40% 35%,#b6e6ae,#6fbb73 58%,#3d8b4e);box-shadow:0 10px 0 rgba(0,0,0,.25);-webkit-mask:radial-gradient(circle closest-side,#000 70%,transparent 71%),conic-gradient(from var(--r,30deg),transparent 0 26deg,#000 26deg);-webkit-mask-composite:source-over;mask:radial-gradient(circle closest-side,#000 70%,transparent 71%),conic-gradient(from var(--r,30deg),transparent 0 26deg,#000 26deg);mask-composite:add;opacity:.8;transition:opacity .25s,filter .25s}
 .tabs button{isolation:isolate}
 .tabs button i{display:none}
@@ -188,8 +188,12 @@ nav .links a:hover{text-decoration:underline;text-decoration-thickness:3px;text-
 .tabs{justify-content:center;flex-wrap:nowrap;gap:clamp(6px,2vw,28px);margin:clamp(20px,4vw,50px) 0 10px}
 .tabs button:nth-child(odd){translate:0 -14px}.tabs button:nth-child(even){translate:0 18px}
 .tabs button{padding:0 clamp(12px,2.4vw,34px);pointer-events:auto}
+.tabs button{animation:padbob 7s ease-in-out infinite}
+.tabs button:nth-child(2){animation-duration:8.5s;animation-delay:-2s}.tabs button:nth-child(3){animation-duration:7.8s;animation-delay:-4s}.tabs button:nth-child(4){animation-duration:9s;animation-delay:-1s}
+@keyframes padbob{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-7px) rotate(2.5deg)}}
+@media(prefers-reduced-motion:reduce){.tabs button{animation:none}}
 .tap{text-align:center;color:#9fc4b4;font:500 14px 'Nunito',system-ui,sans-serif;margin:26px 0 0}
-@media(max-width:760px){.tabs{display:grid;grid-template-columns:1fr 1fr;justify-items:center;gap:6px 8px}.tabs button{width:min(42vw,175px)}}
+@media(max-width:760px){.tabs{display:grid;grid-template-columns:1fr 1fr;justify-items:center;gap:6px 8px}.tabs button{width:min(46vw,200px)}.tabs button:nth-child(n){translate:0 0}}
 #pdlg{width:min(1000px,94vw);max-width:none;max-height:90vh;padding:0;border:1px solid rgba(159,232,200,.3);border-radius:16px;background:#0a1826;color:#e6fff4;box-shadow:0 30px 80px rgba(0,0,0,.6);overflow:auto}
 #pdlg::backdrop{background:rgba(3,10,18,.72);backdrop-filter:blur(3px)}
 #pdlg[open]{animation:pdpop .3s ease-out}
@@ -485,7 +489,7 @@ const outline=f=>{const L=[],R=[];f.pts.forEach((p,k)=>{const q=f.pts[Math.min(k
  ctx.quadraticCurveTo(h.x+Math.cos(ha)*f.w*.9,h.y+Math.sin(ha)*f.w*.9,(pts[0][0]+pts[1][0])/2,(pts[0][1]+pts[1][1])/2);ctx.closePath()};
 const at=(f,t)=>{const k=Math.min(f.pts.length-2,Math.floor(t)),u=t-k,a=f.pts[k],b=f.pts[k+1];return {x:a.x+(b.x-a.x)*u,y:a.y+(b.y-a.y)*u,a:Math.atan2(a.y-b.y,a.x-b.x),w:f.w*(PROF[k]+(PROF[k+1]-PROF[k])*u)}};
 const fin=(f,t,side,len,wid,spread,flut)=>{const p=at(f,t);const a=p.a+Math.PI+side*spread+flut;ctx.beginPath();ctx.ellipse(p.x+Math.cos(p.a+side*Math.PI/2)*p.w*.7+Math.cos(a)*len*.5,p.y+Math.sin(p.a+side*Math.PI/2)*p.w*.7+Math.sin(a)*len*.5,len*.5,wid,a,0,7);ctx.fill()};
-const drawFish=(f,t)=>{const c=KC[f.p.l];ctx.globalAlpha=f.dim?.28:1;
+const drawFish=(f,t)=>{const c=KC[f.p.l];ctx.globalAlpha=f.dim?.14:.42;
  const tl=f.pts[f.pts.length-1],tp=f.pts[f.pts.length-3],ta=Math.atan2(tl.y-tp.y,tl.x-tp.x),fl=Math.sin(t*6+f.ph)*.3;
  ctx.fillStyle=c.b==='#1d1d22'?'rgba(40,40,48,.75)':'rgba(255,250,240,.6)';
  for(const s of [-1,1]){ctx.beginPath();const a=ta+s*.45+fl,L=f.w*2.6;ctx.moveTo(tl.x,tl.y);ctx.quadraticCurveTo(tl.x+Math.cos(ta+s*.2)*L*.6,tl.y+Math.sin(ta+s*.2)*L*.6,tl.x+Math.cos(a)*L,tl.y+Math.sin(a)*L);ctx.quadraticCurveTo(tl.x+Math.cos(ta)*L*.55,tl.y+Math.sin(ta)*L*.55,tl.x,tl.y);ctx.fill()}
@@ -501,7 +505,7 @@ let last=0;
 const frame=t=>{t/=1000;const dt=Math.min(.05,t-last||0);last=t;if(W){step(dt,t);
  ctx.setTransform(1,0,0,1,0,0);ctx.drawImage(bg,0,0);ctx.setTransform(dpr,0,0,dpr,0,0);
  for(const p of food){ctx.fillStyle='#c98a4a';ctx.beginPath();ctx.arc(p.x,p.y,3.5,0,7);ctx.fill()}
- ctx.save();ctx.translate(7*S,10*S);ctx.fillStyle='rgba(4,30,24,.35)';for(const f of fish){if(!f.dim){outline(f);ctx.fill()}}ctx.restore();
+ ctx.save();ctx.translate(7*S,10*S);ctx.fillStyle='rgba(4,30,24,.14)';for(const f of fish){if(!f.dim){outline(f);ctx.fill()}}ctx.restore();
  for(const f of fish)if(f.dim)drawFish(f,t);for(const f of fish)if(!f.dim)drawFish(f,t);
  ctx.setTransform(1,0,0,1,0,0);ctx.drawImage(top,0,0);ctx.setTransform(dpr,0,0,dpr,0,0);
  for(const d of drops){ctx.fillStyle='rgba(235,255,248,.9)';ctx.beginPath();ctx.arc(d.x,d.y-d.z,2.6,0,7);ctx.fill()}
