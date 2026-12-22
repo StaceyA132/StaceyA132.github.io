@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Stacey Annan</title>
-<meta name="description" content="Stacey Annan: developer and M.S. CS &amp; AI student at Boston University. Explore my projects as koi in an interactive pond.">
+<meta name="description" content="Stacey Annan: developer and M.S. CS &amp; AI student at Boston University. Browse my projects over a moonlit koi pond.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Stacey Annan">
-<meta property="og:description" content="Developer and M.S. CS &amp; AI student at Boston University. Explore my projects as koi in an interactive pond.">
+<meta property="og:description" content="Developer and M.S. CS &amp; AI student at Boston University. Browse my projects over a moonlit koi pond.">
 <meta property="og:url" content="https://staceya132.github.io/">
 <meta property="og:image" content="https://staceya132.github.io/thumb.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230f2d44'/%3E%3Cpath d='M14 34c6-12 22-16 32-8l8-6-2 10 2 10-8-6c-10 8-26 4-32-0z' fill='%23fbf7ef'/%3E%3Ccircle cx='30' cy='30' r='5' fill='%23e8432e'/%3E%3Ccircle cx='22' cy='35' r='3' fill='%23e8432e'/%3E%3C/svg%3E">
-<meta name="claude:search" content="An interactive developer portfolio built as a koi pond. Each project is a koi fish swimming in a jade pond; tapping a fish opens a lily-pad card with the project's details, tech stack and code link, and tapping the water drops food the fish swim toward. The page opens on the owner's name centered over gentle ripples; scrolling down reveals the full-screen pond, with a splash when a fish is tapped. An All projects list opens every project. Also has lily-pad skill cards, a resume section, a moonlit night pond with fireflies, an about section, a stepping-stone journey timeline, a quick-questions chat, a resume link and contact links. Calm mint and jade style.">
+<meta name="claude:search" content="An interactive developer portfolio built as a koi pond. Koi swim in a moonlit pond behind the projects, which are grouped into AI, Web apps, Systems & testing and iOS tabs with browsable cards linking to each GitHub repo. The page opens on the owner's name centered over gentle ripples; scrolling down reveals the full-screen pond, with a splash when a fish is tapped. An All projects list opens every project. Also has lily-pad skill cards, a resume section, a moonlit night pond with fireflies, an about section, a stepping-stone journey timeline, a quick-questions chat, a resume link and contact links. Calm mint and jade style.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -57,7 +57,7 @@ nav .links a:hover{text-decoration:underline;text-decoration-thickness:3px;text-
 .bottom>*{pointer-events:auto}
 .ctrl i{width:14px;height:14px;border-radius:50%;border:2px solid currentColor}
 @media(max-width:600px){.ctrl{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;max-width:100%}.ctrl button{flex:none}.bottom{bottom:84px}}
-.pond{position:relative;height:calc(100svh - 62px);min-height:540px;max-height:960px;background:var(--night);overflow:hidden}
+.pond{position:relative;min-height:calc(100svh - 62px);background:var(--night);overflow:hidden}
 .pond::before,.pond::after{content:"";position:absolute;left:0;right:0;z-index:1;pointer-events:none}
 .pond::before{top:0;height:200px;background:linear-gradient(180deg,var(--night),rgba(15,45,68,0))}
 .pond::after{bottom:0;height:240px;background:linear-gradient(180deg,rgba(11,28,46,0),var(--band))}
@@ -70,7 +70,30 @@ nav .links a:hover{text-decoration:underline;text-decoration-thickness:3px;text-
 .alll button{width:100%;text-align:left;min-height:48px;padding:8px 14px;border:2px solid #b9d4c6;border-radius:14px;background:#fff;color:#0d2a23;font-weight:700;display:flex;justify-content:space-between;gap:10px}
 .alll button:hover,.alll button:focus-visible{border-color:var(--koi)}
 .alll button span{color:#5a7a6e;font-weight:600;font-size:14px}
-.pond canvas{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:pointer;touch-action:pan-y}
+.pond canvas{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:default;touch-action:pan-y}
+.pj{position:relative;z-index:2;padding:clamp(56px,7vw,110px) max(5vw,16px) clamp(90px,10vw,150px);max-width:1240px;margin:0 auto;pointer-events:none}
+.pj>*{pointer-events:auto}
+.pj h2{color:#fff;text-shadow:0 2px 14px rgba(0,20,30,.6)}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px}
+.tabs button{min-height:48px;padding:0 18px 0 14px;border-radius:999px;border:2px solid rgba(255,255,255,.5);background:rgba(8,26,40,.7);color:#f2fff8;font-weight:800;font-size:16px;display:inline-flex;align-items:center;gap:10px}
+.tabs button i{width:14px;height:14px;border-radius:50%;border:2px solid currentColor}
+.tabs button span{opacity:.75;font-weight:700}
+.tabs button[aria-selected=true]{background:#f2fff8;color:#0d2a23;border-color:#f2fff8}
+.pcards{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 18px;scrollbar-width:thin}
+.card2{flex:0 0 min(440px,86%);scroll-snap-align:start;background:#fbfffd;color:#0d2a23;border-radius:28px;padding:22px 24px;display:flex;flex-direction:column;box-shadow:0 14px 30px rgba(0,0,0,.35)}
+.card2 .k{display:flex;align-items:center;gap:8px;font-weight:800;font-size:14px;color:#2f5a4e;margin-bottom:6px}
+.card2 .k i{width:12px;height:12px;border-radius:50%}
+.card2 h3{font-size:clamp(24px,2.6vw,30px);margin-bottom:8px}
+.card2 p{margin:0 0 14px;font-size:15.5px;line-height:1.5}
+.card2 .ch{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
+.card2 .ch span{padding:3px 11px;border-radius:999px;background:#d9f6ea;font-size:13.5px;font-weight:700}
+.card2 ul{list-style:none;margin:0 0 16px;padding:0;display:grid;gap:6px}
+.card2 ul a{display:flex;justify-content:space-between;gap:10px;padding:8px 12px;border:2px solid #b9d4c6;border-radius:14px;text-decoration:none;color:#0d2a23;font-weight:700;font-size:14.5px}
+.card2 ul a:hover{border-color:var(--koi)}
+.card2 .vc{margin-top:auto;align-self:flex-start;min-height:46px;display:inline-flex;align-items:center;padding:0 20px;border-radius:999px;background:var(--koi);color:#fff;font-weight:800;text-decoration:none}
+.nav2{display:flex;align-items:center;gap:14px;margin-top:6px;color:#e6fff4;font-weight:700}
+.nav2 button{width:48px;height:48px;border-radius:50%;border:2px solid rgba(255,255,255,.55);background:rgba(8,26,40,.7);color:#fff;font-size:20px}
+.nav2 button:hover{background:rgba(8,26,40,.95)}
 .pond .tip{margin:0;background:rgba(8,32,27,.72);color:#e6fff4;padding:8px 14px;border-radius:999px;font-size:14px;font-weight:700;pointer-events:none}
 </style>
 <style>
@@ -96,19 +119,14 @@ nav .links a:hover{text-decoration:underline;text-decoration-thickness:3px;text-
   </div>
 </header>
 
-<section id="pond" aria-label="Koi pond of projects">
+<section id="pond" aria-label="Projects">
   <div class="pond" id="pondbox">
     <canvas id="cv" aria-hidden="true"></canvas>
-    <button class="allb" id="allb">All projects</button>
-    <div class="bottom">
-      <p class="tip">Every koi is a project. Tap one to open it, or tap the water to feed them.</p>
-      <div class="ctrl" role="group" aria-label="Show koi by type">
-    <button id="f-all" data-f="all" aria-pressed="true"><i style="background:conic-gradient(#fbf7ef 0 25%,#ff8a2a 0 50%,#f3c64a 0 75%,#1d1d22 0)"></i>All koi</button>
-    <button id="f-ai" data-f="ai" aria-pressed="false"><i style="background:radial-gradient(circle at 40% 40%,#e8432e 35%,#fbf7ef 36%)"></i>AI</button>
-    <button id="f-fs" data-f="fs" aria-pressed="false"><i style="background:#ff8a2a"></i>Web apps</button>
-    <button id="f-sys" data-f="sys" aria-pressed="false"><i style="background:#f3c64a"></i>Systems &amp; testing</button>
-    <button id="f-ios" data-f="ios" aria-pressed="false"><i style="background:radial-gradient(circle at 40% 40%,#ff7a2e 35%,#1d1d22 36%)"></i>iOS</button>
-  </div>
+    <div class="pj">
+      <h2>Projects</h2>
+      <div class="tabs" role="tablist" aria-label="Project types" id="tabs"></div>
+      <div class="pcards" id="cards" tabindex="0" aria-live="polite"></div>
+      <div class="nav2"><button id="pv" aria-label="Previous project">←</button><span id="pc"></span><button id="nx" aria-label="Next project">→</button></div>
     </div>
   </div>
 </section>
@@ -254,7 +272,6 @@ dialog[open] .card{animation:float .5s cubic-bezier(.2,1.3,.4,1)}
 .act a[hidden]{display:none}
 .act .sp{flex:1}
 </style>
-<dialog id="alld" aria-labelledby="all-h"><div class="card"><div class="top"><span id="all-h">All projects</span><button id="all-x" aria-label="Close">×</button></div><ul class="alll" id="alll"></ul></div></dialog>
 <dialog id="dlg" aria-labelledby="d-name">
   <div class="card">
     <div class="top"><span><i id="d-dot"></i><span id="d-line"></span></span><button id="d-x" aria-label="Close">×</button></div>
@@ -398,7 +415,7 @@ const frame=t=>{t/=1000;const dt=Math.min(.05,t-last||0);last=t;if(W){step(dt,t)
  for(const r of ripples){if(r.d>0)continue;ctx.strokeStyle=`rgba(255,255,255,${Math.max(0,r.l)*.7})`;ctx.lineWidth=2;ctx.beginPath();ctx.ellipse(r.x,r.y,r.r,r.r*.7,0,0,7);ctx.stroke()}
  if(night)for(const f of flies){const fx=(f.x+Math.sin(t*.2*f.s+f.p)*.04)*W,fy=(f.y+Math.cos(t*.17*f.s+f.p)*.05)*H,a=.35+.65*Math.max(0,Math.sin(t*1.6*f.s+f.p));const fg=ctx.createRadialGradient(fx,fy,0,fx,fy,14);fg.addColorStop(0,`rgba(230,255,150,${a})`);fg.addColorStop(1,'rgba(230,255,150,0)');ctx.fillStyle=fg;ctx.beginPath();ctx.arc(fx,fy,14,0,7);ctx.fill();ctx.fillStyle=`rgba(250,255,210,${a})`;ctx.beginPath();ctx.arc(fx,fy,2,0,7);ctx.fill()}
  ctx.font=`800 ${Math.round(12+S*2)}px Nunito, system-ui, sans-serif`;ctx.textAlign='center';ctx.textBaseline='middle';
- for(const f of fish){if(f.dim)continue;const tw=ctx.measureText(f.p.n).width+16,x=Math.max(tw/2+4,Math.min(W-tw/2-4,f.x)),y=Math.max(14,f.y-f.w*2.4-8);ctx.fillStyle='rgba(8,32,27,.72)';ctx.beginPath();ctx.roundRect(x-tw/2,y-11,tw,22,11);ctx.fill();ctx.fillStyle='#f2fff8';ctx.fillText(f.p.n,x,y+1)}
+ if(false)for(const f of fish){if(f.dim)continue;const tw=ctx.measureText(f.p.n).width+16,x=Math.max(tw/2+4,Math.min(W-tw/2-4,f.x)),y=Math.max(14,f.y-f.w*2.4-8);ctx.fillStyle='rgba(8,32,27,.72)';ctx.beginPath();ctx.roundRect(x-tw/2,y-11,tw,22,11);ctx.fill();ctx.fillStyle='#f2fff8';ctx.fillText(f.p.n,x,y+1)}
 }
  if(PW&&!(scrollY>innerHeight)){ctx=pctx;pctx.setTransform(1,0,0,1,0,0);pctx.clearRect(0,0,pc.width,pc.height);pctx.setTransform(dpr,0,0,dpr,0,0);
   const sp0=reduce?.2:1;
@@ -419,19 +436,23 @@ cv.addEventListener('pointermove',e=>{if(e.pointerType==='mouse')ptr=pos(e)});
 cv.addEventListener('pointerleave',()=>{ptr=null});
 cv.addEventListener('click',e=>{const p=pos(e);let hit=null,bd=1e9;for(const f of fish){if(f.dim)continue;for(let k=0;k<7;k++){const q=f.pts[k],d=Math.hypot(q.x-p.x,q.y-p.y);if(d<bd){bd=d;hit=f}}}
  ripples.push({x:p.x,y:p.y,r:4,l:1});
- if(hit&&bd<f_hit()){splash(hit.x,hit.y);hit.a+=2.2;setTimeout(()=>open(hit.i),reduce?0:450)}
- else{food.push({x:p.x+(Math.random()-.5)*10,y:p.y,l:1},{x:p.x+(Math.random()-.5)*16,y:p.y+(Math.random()-.5)*16,l:1})}});
+ {food.push({x:p.x+(Math.random()-.5)*10,y:p.y,l:1},{x:p.x+(Math.random()-.5)*16,y:p.y+(Math.random()-.5)*16,l:1})}});
 const f_hit=()=>Math.max(26,24*S+10);
 const splash=(x,y)=>{for(let k=0;k<3;k++)ripples.push({x,y,r:6,l:1,d:k*.15});if(!reduce)for(let k=0;k<16;k++){const a=Math.random()*6.28,v=40+Math.random()*90;drops.push({x,y,vx:Math.cos(a)*v,z:1,vz:120+Math.random()*160})}};
 $('copy').addEventListener('click',async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText('staceyannan28@gmail.com');b.textContent='Copied!'}catch(_){b.textContent='staceyannan28@gmail.com'}setTimeout(()=>b.textContent='Copy my email',2200)});
-/* filters + list */
-const fbs=[...document.querySelectorAll('[data-f]')];
-fbs.forEach(b=>b.addEventListener('click',()=>{const f=b.dataset.f;fbs.forEach(x=>x.setAttribute('aria-pressed',x===b));fish.forEach(x=>x.dim=!(f==='all'||x.p.l===f))}));
-/* all projects */
-const alld=$('alld');
-$('alll').innerHTML=Object.keys(LINES).map(l=>`<li><h4><i style="background:${DOT[l]}"></i>${LINES[l]}</h4></li>`+P.map((p,i)=>p.l===l?`<li><button data-all="${i}">${p.full||p.n}<span>${p.baby?'In progress':'Open →'}</span></button></li>`:'').join('')).join('');
-$('allb').addEventListener('click',()=>alld.showModal());$('all-x').addEventListener('click',()=>alld.close());
-alld.addEventListener('click',e=>{if(e.target===alld){alld.close();return}const b=e.target.closest('[data-all]');if(b){alld.close();open(+b.dataset.all)}});
+/* project sections */
+{const TABS=['ai','fs','sys','ios'];let tab='ai',idx=0;const tb=$('tabs'),cd=$('cards');
+ tb.innerHTML=TABS.map(l=>`<button role="tab" data-t="${l}" aria-selected="${l===tab}"><i style="background:${DOT[l]}"></i>${LINES[l]}<span>${P.filter(p=>p.l===l).length}</span></button>`).join('');
+ const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+ const list=()=>P.filter(p=>p.l===tab);
+ const draw=()=>{const L=list();cd.innerHTML=L.map(p=>`<article class="card2"><div class="k"><i style="background:${DOT[p.l]}"></i>${LINES[p.l]}</div><h3>${esc(p.full||p.n)}</h3><p>${esc(p.d)}</p><div class="ch">${p.s.map(x=>`<span>${esc(x)}</span>`).join('')}</div>${p.apps?`<ul>${p.apps.map(a=>`<li><a href="${GH+a[2]}">${esc(a[0])}<span>Code →</span></a></li>`).join('')}</ul>`:''}<a class="vc" href="${p.u}">View on GitHub →</a></article>`).join('');idx=0;cd.scrollLeft=0;count()};
+ const count=()=>{const L=list();$('pc').textContent=`${idx+1} of ${L.length}`};
+ const go=d=>{const L=list();idx=Math.max(0,Math.min(L.length-1,idx+d));const c=cd.children[idx];if(c)cd.scrollTo({left:c.offsetLeft-cd.offsetLeft,behavior:reduce?'auto':'smooth'});count()};
+ cd.addEventListener('scroll',()=>{const w=cd.children[0]?.offsetWidth+18||1;idx=Math.round(cd.scrollLeft/w);count()},{passive:true});
+ tb.addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(!b)return;tab=b.dataset.t;tb.querySelectorAll('button').forEach(x=>x.setAttribute('aria-selected',x===b));draw()});
+ $('pv').addEventListener('click',()=>go(-1));$('nx').addEventListener('click',()=>go(1));
+ cd.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){go(1);e.preventDefault()}if(e.key==='ArrowLeft'){go(-1);e.preventDefault()}});
+ draw()}
 /* dialog */
 const dlg=$('dlg');let cur=0;
 const fill=i=>{cur=i;const p=P[i];const im=$('d-img');if(p.img){im.src=p.img;im.alt='Screenshot of '+(p.full||p.n);im.hidden=false}else{im.hidden=true;im.removeAttribute('src')}$('d-dot').style.background=DOT[p.l];$('d-line').textContent=p.baby?'Baby koi, in progress':LINES[p.l]+' koi';$('d-code').textContent=p.baby?'Follow on GitHub →':'View code →';$('d-name').textContent=p.full||p.n;$('d-desc').textContent=p.d;$('d-chips').innerHTML=p.s.map(s=>`<span>${s}</span>`).join('');$('d-code').href=p.u;$('d-apps').innerHTML=(p.apps||[]).map(a=>`<li><a href="${GH+a[2]}"><b>${a[0]}</b><small>${a[1]}</small><span>Code →</span></a></li>`).join('')};
