@@ -539,7 +539,7 @@ const splash=(x,y)=>{for(let k=0;k<3;k++)ripples.push({x,y,r:6,l:1,d:k*.15});if(
 $('copy').addEventListener('click',async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText('staceyannan28@gmail.com');b.textContent='Copied!'}catch(_){b.textContent='staceyannan28@gmail.com'}setTimeout(()=>b.textContent='Copy my email',2200)});
 /* project sections */
 {const TABS=['ai','fs','sys','ios'];let tab='ai',idx=0;const tb=$('tabs'),cd=$('cards');
- tb.innerHTML=TABS.map(l=>`<button data-t="${l}" aria-haspopup="dialog"><i style="background:${DOT[l]}"></i>${LINES[l]}<span>${P.filter(p=>p.l===l||(p.also||[]).includes(l)).length}</span></button>`).join('');
+ tb.innerHTML=TABS.map(l=>`<button data-t="${l}" aria-haspopup="dialog"><i style="background:${DOT[l]}"></i>${LINES[l]}</button>`).join('');
  const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
  const list=()=>P.filter(p=>p.l===tab||(p.also||[]).includes(tab));
  const EXT={Swift:'swift',Python:'py',Java:'java',TypeScript:'ts',JavaScript:'js',React:'jsx'};
