@@ -179,7 +179,7 @@ nav .links a:hover{text-decoration:underline;text-decoration-thickness:3px;text-
 @media(max-width:900px){.lps{grid-template-columns:repeat(2,minmax(0,1fr))}.lps li:nth-child(n){--x:0px}}
 @media(max-width:600px){.lps{grid-template-columns:minmax(0,1fr);gap:16px}.lps li.lp:nth-child(n){width:min(340px,92%);--x:0px;--y:0px}.lps li:nth-child(odd){justify-self:start}.lps li:nth-child(even){justify-self:end}}
 .tabs{gap:clamp(8px,2vw,22px);align-items:center}
-.tabs button{position:relative;width:clamp(150px,20vw,250px);aspect-ratio:1/.92;min-height:0;padding:0;border:0;background:none;color:#0d2a23;display:grid;place-items:center;align-content:center;gap:2px;font:700 clamp(15px,1.7vw,21px)/1.15 'Nunito',system-ui,sans-serif;text-align:center;transition:scale .25s}
+.tabs button{position:relative;width:clamp(170px,25vw,310px);margin:0 -16px;aspect-ratio:1/.92;min-height:0;padding:0;border:0;background:none;color:#0d2a23;display:grid;place-items:center;align-content:center;gap:2px;font:700 clamp(16px,1.9vw,24px)/1.15 'Nunito',system-ui,sans-serif;text-align:center;transition:scale .25s}
 .tabs button::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:50%;background:repeating-conic-gradient(from var(--r,30deg),rgba(255,255,255,.14) 0 1deg,transparent 1deg 40deg),radial-gradient(circle at 40% 35%,#b6e6ae,#6fbb73 58%,#3d8b4e);box-shadow:0 10px 0 rgba(0,0,0,.25);-webkit-mask:radial-gradient(circle closest-side,#000 70%,transparent 71%),conic-gradient(from var(--r,30deg),transparent 0 26deg,#000 26deg);-webkit-mask-composite:source-over;mask:radial-gradient(circle closest-side,#000 70%,transparent 71%),conic-gradient(from var(--r,30deg),transparent 0 26deg,#000 26deg);mask-composite:add;opacity:.8;transition:opacity .25s,filter .25s}
 .tabs button{isolation:isolate}
 .tabs button i{display:none}
@@ -193,7 +193,7 @@ nav .links a:hover{text-decoration:underline;text-decoration-thickness:3px;text-
 @keyframes padbob{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-7px) rotate(2.5deg)}}
 @media(prefers-reduced-motion:reduce){.tabs button{animation:none}}
 .tap{text-align:center;color:#9fc4b4;font:500 14px 'Nunito',system-ui,sans-serif;margin:26px 0 0}
-@media(max-width:760px){.tabs{display:grid;grid-template-columns:1fr 1fr;justify-items:center;gap:6px 8px}.tabs button{width:min(46vw,200px)}.tabs button:nth-child(n){translate:0 0}}
+@media(max-width:760px){.tabs{display:grid;grid-template-columns:1fr 1fr;justify-items:center;gap:6px 8px}.tabs button{width:min(49vw,215px);margin:0 -6px}.tabs button:nth-child(n){translate:0 0}}
 #pdlg{width:min(1000px,94vw);max-width:none;max-height:90vh;padding:0;border:1px solid rgba(159,232,200,.3);border-radius:16px;background:#0a1826;color:#e6fff4;box-shadow:0 30px 80px rgba(0,0,0,.6);overflow:auto}
 #pdlg::backdrop{background:rgba(3,10,18,.72);backdrop-filter:blur(3px)}
 #pdlg[open]{animation:pdpop .3s ease-out}
