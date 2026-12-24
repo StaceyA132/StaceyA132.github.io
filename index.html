@@ -156,6 +156,7 @@ nav .links a:hover{text-decoration:underline;text-decoration-thickness:3px;text-
 #about{background:linear-gradient(180deg,var(--band) 0%,var(--band) 62%,#10314c 100%);padding-bottom:clamp(72px,8vw,120px)}
 .dark h2{color:var(--mint)}
 .about .lead{font-size:clamp(17px,1.7vw,20px);max-width:62ch;margin:0 0 40px;color:#dbeee6}
+.edus{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 22px;align-items:stretch}.edus .cert{grid-column:1/-1}.edus .cert .chips2{margin-top:0}@media(max-width:760px){.edus{grid-template-columns:minmax(0,1fr)}}
 .edu .schools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
 .sch{display:flex;gap:16px;align-items:flex-start}
 .badge{flex:none;width:58px;height:58px;border-radius:10px;display:grid;place-items:center;font:700 18px 'Nunito',system-ui,sans-serif;color:#0d2a23;background:radial-gradient(circle at 35% 30%,#b6e6ae,#5aa86a 70%,#3d8b4e)}
@@ -235,16 +236,21 @@ nav .links a:hover{text-decoration:underline;text-decoration-thickness:3px;text-
 <section class="band dark about" id="about"><div class="in">
   <div class="sh"><p class="kick">About me</p><h2>A little about me.</h2><i class="rule"></i></div>
   <p class="lead">I'm a developer based in New York, currently earning my master's in Computer Science and AI at Boston University. I love building things end to end, from web and iOS apps to AI tools. I'm currently looking for full-time developer roles.</p>
-  <article class="box edu"><span class="tab">Education</span>
-    <div class="schools">
-      <div class="sch"><div class="badge">BU</div><div><p class="dt">Expected May 2028</p><h3>Boston University</h3><p>Master of Computer Science and Artificial Intelligence</p></div></div>
-      <div class="sch"><div class="badge">LC</div><div><p class="dt">January 2025</p><h3>Lehman College (CUNY)</h3><p>Bachelor of Science in Computer Science</p></div></div>
-    </div>
+  <div class="edus">
+  <article class="box edu"><span class="tab">Master's</span>
+    <div class="sch"><div class="badge">BU</div><div><p class="dt">Expected May 2028</p><h3>Boston University</h3><p>Master of Computer Science and Artificial Intelligence</p></div></div>
     <p class="lab">Coursework</p>
-    <div class="chips2 two"><span class="">Applied Machine Learning</span><span class="">Cloud Computing</span><span class="">GPU Computing for Data &amp; Cloud</span><span class="">Scalable Data Analytics Systems</span></div>
-    <p class="lab">Certifications</p>
+    <div class="chips2"><span>Applied Machine Learning</span><span>Cloud Computing</span><span>GPU Computing for Data &amp; Cloud</span><span>Scalable Data Analytics Systems</span></div>
+  </article>
+  <article class="box edu"><span class="tab">Bachelor's</span>
+    <div class="sch"><div class="badge">LC</div><div><p class="dt">January 2025</p><h3>Lehman College (CUNY)</h3><p>Bachelor of Science in Computer Science</p></div></div>
+    <p class="lab">Coursework</p>
+    <div class="chips2"><span>Data Structures &amp; Algorithms (Java)</span><span>Java Programming</span><span>Web Development</span><span>iOS Mobile Development</span></div>
+  </article>
+  <article class="box edu cert"><span class="tab">Certifications</span>
     <div class="chips2"><span class="hot">IBM Introduction to Software Engineering</span><span class="hot">CodePath iOS Development</span></div>
   </article>
+  </div>
 </div></section>
 
 <section class="band dark" id="skills"><div class="in">
