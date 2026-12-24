@@ -185,6 +185,7 @@ nav .links a:hover{text-decoration:underline;text-decoration-thickness:3px;text-
 .tabs button i{display:none}
 .tabs button span{font-weight:500;font-size:clamp(12px,1.1vw,14px);opacity:.8}
 .tabs button:hover,.tabs button:focus-visible{scale:1.07;outline:none}
+.tabs button{text-align:center;line-height:1.2}
 .tabs{justify-content:center;flex-wrap:nowrap;gap:clamp(6px,2vw,28px);margin:clamp(20px,4vw,50px) 0 10px}
 .tabs button:nth-child(odd){translate:0 -14px}.tabs button:nth-child(even){translate:0 18px}
 .tabs button{padding:0 clamp(12px,2.4vw,34px);pointer-events:auto}
@@ -543,7 +544,7 @@ const splash=(x,y)=>{for(let k=0;k<3;k++)ripples.push({x,y,r:6,l:1,d:k*.15});if(
 $('copy').addEventListener('click',async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText('staceyannan28@gmail.com');b.textContent='Copied!'}catch(_){b.textContent='staceyannan28@gmail.com'}setTimeout(()=>b.textContent='Copy my email',2200)});
 /* project sections */
 {const TABS=['ai','fs','sys','ios'];let tab='ai',idx=0;const tb=$('tabs'),cd=$('cards');
- tb.innerHTML=TABS.map(l=>`<button data-t="${l}" aria-haspopup="dialog"><i style="background:${DOT[l]}"></i>${LINES[l]}</button>`).join('');
+ tb.innerHTML=TABS.map(l=>`<button data-t="${l}" aria-haspopup="dialog" aria-label="${LINES[l]}"><i style="background:${DOT[l]}"></i>${LINES[l].replace(' & ',' &amp;<br>')}</button>`).join('');
  const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
  const list=()=>P.filter(p=>p.l===tab||(p.also||[]).includes(tab));
  const EXT={Swift:'swift',Python:'py',Java:'java',TypeScript:'ts',JavaScript:'js',React:'jsx'};
