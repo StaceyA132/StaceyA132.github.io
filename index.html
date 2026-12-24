@@ -131,7 +131,7 @@ nav .links a:hover{text-decoration:underline;text-decoration-thickness:3px;text-
   <i class="ring"></i><i class="ring"></i><i class="ring"></i>
   <div class="txt" id="itxt">
     <h1>Stacey Annan</h1>
-    <p>Developer and M.S. CS &amp; AI student at Boston University, building safe, reliable AI tools.</p>
+    <p>Developer and M.S. CS &amp; AI student at Boston University, building iOS apps and AI tools.</p>
   </div>
 </header>
 
@@ -203,7 +203,8 @@ nav .links a:hover{text-decoration:underline;text-decoration-thickness:3px;text-
 .pdh h3{margin:0;font:700 clamp(22px,3vw,30px)/1.15 'Fredoka',system-ui,sans-serif;color:#fff}
 #pd-x{width:44px;height:44px;flex:none;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:transparent;color:#fff;font-size:18px}
 #pd-x:hover{background:rgba(255,255,255,.1)}
-#pdlg .pcards{padding:4px 22px 18px;scroll-padding:0 22px}
+#pdlg .pcards{padding:4px 22px 18px;scroll-padding:0 22px;scrollbar-width:thin;scrollbar-color:rgba(159,232,200,.35) transparent}
+#pdlg .pcards::-webkit-scrollbar{height:6px}#pdlg .pcards::-webkit-scrollbar-track{background:transparent}#pdlg .pcards::-webkit-scrollbar-thumb{background:rgba(159,232,200,.35);border-radius:6px}
 #pdlg .nav2{padding:0 22px 22px;justify-content:center}
 @media(max-width:760px){#pdlg .card2{flex-basis:90%}}
 .tabs button[aria-selected]{color:#0d2a23;background:none;box-shadow:none}
@@ -235,7 +236,7 @@ nav .links a:hover{text-decoration:underline;text-decoration-thickness:3px;text-
   <p class="lead">I'm a developer based in New York, currently earning my master's in Computer Science and AI at Boston University. I love building things end to end, from web and iOS apps to AI tools. I'm currently looking for full-time developer roles.</p>
   <article class="box edu"><span class="tab">Education</span>
     <div class="schools">
-      <div class="sch"><div class="badge">BU</div><div><p class="dt">Expected May 2028</p><h3>Boston University</h3><p>Master of Science in Computer Science &amp; AI</p></div></div>
+      <div class="sch"><div class="badge">BU</div><div><p class="dt">Expected May 2028</p><h3>Boston University</h3><p>Master of Computer Science and Artificial Intelligence</p></div></div>
       <div class="sch"><div class="badge">LC</div><div><p class="dt">January 2025</p><h3>Lehman College (CUNY)</h3><p>Bachelor of Science in Computer Science</p></div></div>
     </div>
     <p class="lab">Coursework</p>
@@ -423,9 +424,9 @@ const P=[
  {n:'Shelf Life',full:'Shelf Life: AI Book Recommender',l:'ai',d:'Describe the kind of book you are in the mood for, and Shelf Life finds it by searching 10,000 Goodreads books by meaning instead of keywords. It turns books into sentence-transformer embeddings and ranks them with cosine similarity, the same technique behind semantic search and RAG. It also has "More like this" picks with a "Why this match?" panel, a blender that finds books between two favorites, and a 2D map of all 10,000 books. Runs free on a laptop with an open-source model.',s:['Python','sentence-transformers','NumPy','scikit-learn','pandas','Plotly','Streamlit'],u:GH+'shelf-life-book-recommender'},
  {n:'Sobre',full:'Sobre: Letter Explainer',l:'ai',also:['ios'],d:'An iPhone app that explains confusing bills, medical letters and government letters in plain words, in the language you read best. Scan a letter and it tells you who sent it, what it says and what to do next. It can translate the explanation or read it out loud. The AI runs on the phone with Apple Intelligence, so letters stay private. It also checks the AI: Swift code confirms that every date, amount and phone number really appears in the original letter, and hides anything it cannot confirm.',s:['Swift','SwiftUI','Apple Foundation Models','Vision','VisionKit','Translation','SwiftData','Swift Testing'],u:GH+'sobre-letter-explainer'},
  {n:'Segue',full:'Segue: Mood Music',l:'ios',also:['ai'],d:'An iPhone app that builds a playlist from how you feel to how you want to feel. Type a feeling or tap a mood map, choose to lift up, calm down or stay, and it makes a journey of 8 songs that moves there in small steps. Apple\'s on-device AI only reads the feeling, and tested Swift code picks the songs from a list of 164, so it never makes up songs. Each journey becomes a star in a night sky of your moods. Moods stay on the phone, and if someone writes that they may hurt themselves, it shows how to reach 988 instead of a playlist.',s:['Swift','SwiftUI','Apple Foundation Models','SwiftData','Swift Testing'],u:GH+'segue-mood-music'},
- {n:'Recipe App',full:'Recipe App',l:'ios',d:'Search for meals, view their ingredients and jump straight to each recipe. Save meals to a favorites list, or browse every meal from A to Z by letter. Built natively in UIKit with data from a recipe API decoded safely into Swift models.',s:['Swift','UIKit','URLSession','Codable','UserDefaults'],u:GH+'recipe-app'},
- {n:'Digimon App',full:'Digimon App',l:'ios',d:'Browse different Digimon, see each one\'s evolution stages and view key details about every character. Data comes from an API and is parsed into Swift models to show the evolution paths.',s:['Swift','UIKit','URLSession','Codable'],u:GH+'digimon-app'},
- {n:'MovieExplorer',full:'MovieExplorer',l:'ios',d:'Browse movies pulled from a movie database API in a scrolling grid. Tap one to see its description, rating and other details, and favorite the movies you like. Favorites are saved on the device, and the app follows an MVC structure with Auto Layout.',s:['Swift','UIKit','URLSession','Codable','UserDefaults','Auto Layout'],u:GH+'MovieExplorer'},
+ {n:'Recipe App',full:'Recipe App',l:'ios',d:'An iPhone app for searching meals, browsing them from A to Z and saving favorites. I first built it in UIKit in 2024, then rebuilt every screen in SwiftUI. You cook with ingredients you can tick off and numbered steps, and can swap an ingredient you don\'t have. Each new search cancels the one before it, so old results never replace new ones. On-device AI only sorts foods into groups for the swaps, after the AI alone gave bad cooking advice.',s:['Swift','SwiftUI','URLSession','Codable','Foundation Models'],u:GH+'recipe-app'},
+ {n:'Digimon App',full:'Digimon App',l:'ios',d:'An iPhone app styled like a Digivice for exploring all 1,488 Digimon, loading a page at a time as you scroll. Search by name and see each one\'s level, type, attribute and skills. Follow what it evolves from and to, and open any of them with a tap. It has English and Japanese descriptions, light and dark themes, and a Try Again button if loading fails.',s:['Swift','SwiftUI','URLSession','Codable','async/await'],u:GH+'digimon-app'},
+ {n:'MovieExplorer',full:'MovieExplorer',l:'ios',d:'An iPhone app for finding something to watch, rebuilt from an unfinished UIKit class lab in SwiftUI with a movie-theater look. Browse trending, popular and coming soon movies from TMDB, or search by title or genre. Movie pages show the cast, trailer and where to stream. Movie night picks a well-rated movie by genre and length, and favorites stay saved on the phone.',s:['Swift','SwiftUI','TMDB API','Codable','async/await'],u:GH+'MovieExplorer'},
  {n:'Task App',full:'Task App',l:'ios',d:'A task manager where you can add, view and delete tasks, each with a title, note and due date. A tab bar switches between the task list and a calendar view, and tasks stay saved after the app is closed.',s:['Swift','UIKit','UICalendarView','Codable','UserDefaults'],u:GH+'Taskapp'},
  {n:'Trivia',full:'Trivia',l:'ios',d:'A trivia game with questions from the Open Trivia Database API, including multiple choice and true or false. It shows whether each answer was right before moving on, shows your score at the end, and loads a new set of questions to play again.',s:['Swift','UIKit','URLSession','Codable','REST API'],u:GH+'Trivia2'},
 ];
@@ -454,7 +455,7 @@ const drawBG=()=>{
  for(let y=20;y<H;y+=46+rnd()*40){rock(-12+rnd()*12,y,24+rnd()*20);rock(W+12-rnd()*12,y,24+rnd()*20)}
  g=top.getContext('2d');g.setTransform(dpr,0,0,dpr,0,0);
  const m=Math.min(W,H);
- pads=[[.13,.26,.11,1],[.87,.22,.09,0],[.8,.8,.12,1],[.2,.82,.075,0],[.55,.14,.06,0],[.42,.88,.07,0]].map(q=>({x:q[0]*W,y:q[1]*H,r:q[2]*m,f:q[3]}));
+ pads=[[.1,.74,.09,1],[.92,.68,.07,0],[.8,.88,.12,1],[.3,.92,.07,0],[.6,.74,.05,0],[.5,.96,.06,0]].map(q=>({x:q[0]*W,y:q[1]*H,r:q[2]*m,f:q[3]}));
  for(const p of pads){const a0=rnd()*6.28;g.fillStyle='rgba(0,0,0,.22)';g.beginPath();g.moveTo(p.x+7,p.y+9);g.arc(p.x+7,p.y+9,p.r,a0+.35,a0+6.0);g.closePath();g.fill();
   let pg=g.createRadialGradient(p.x-p.r*.3,p.y-p.r*.3,p.r*.1,p.x,p.y,p.r);pg.addColorStop(0,N?'#4f8a5c':'#7cc46d');pg.addColorStop(1,N?'#173a26':'#2f7d3f');g.fillStyle=pg;g.beginPath();g.moveTo(p.x,p.y);g.arc(p.x,p.y,p.r,a0+.35,a0+6.0);g.closePath();g.fill();
   g.strokeStyle='rgba(255,255,255,.18)';g.lineWidth=1.5;for(let k=0;k<6;k++){const a=a0+.7+k*.9;g.beginPath();g.moveTo(p.x,p.y);g.lineTo(p.x+Math.cos(a)*p.r*.85,p.y+Math.sin(a)*p.r*.85);g.stroke()}
